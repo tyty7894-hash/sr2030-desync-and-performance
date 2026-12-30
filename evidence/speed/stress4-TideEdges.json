@@ -1,0 +1,17 @@
+{
+  "version": 4,
+  "recording": true,
+  "baseline": "f316659511f1ae12dd0876134a225c836ab7f1b18af35cccb2e6bbb9a52a2ce1",
+  "tested": "fd9ffd24a7ce888e44c88787d76340e83c34e71a4ee806e227909281feedf86a",
+  "exact": true,
+  "fixture": "artificial",
+  "seconds": 49.03,
+  "checked": 8880,
+  "nodes": 25247617,
+  "buckets": 8446474,
+  "success": 7533,
+  "cap": 32,
+  "sea": 8880,
+  "external": 88,
+  "ordinary_clear": 133
+}

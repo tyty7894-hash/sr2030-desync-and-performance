@@ -1,0 +1,209 @@
+{
+  "Ridge": {
+    "source": "trial-Ridge.json",
+    "source_sha256": "ae5eaae67f1847b40bd8f6d087c14f255b96c0da22d607b38d4e46288ca1dd93",
+    "versions": [
+      {
+        "name": "Speed1",
+        "body": "AheadRegion",
+        "route": 2,
+        "setup": 0,
+        "schedule": -1
+      },
+      {
+        "name": "Stable",
+        "body": "PaceLoop",
+        "route": 2,
+        "setup": 1,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Pace2"
+      },
+      {
+        "name": "Map",
+        "body": "PaceLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Dash2",
+        "sparse": true,
+        "foreign": true
+      },
+      {
+        "name": "Dash",
+        "body": "DashLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Dash2",
+        "sparse": true,
+        "foreign": true
+      }
+    ]
+  },
+  "OrchardRepeat": {
+    "source": "trial-OrchardRepeat.json",
+    "source_sha256": "aaf4abc56d30d4562e34acb09cd3dbfca2b8eb77610a7fe9982a4124366e7c5b",
+    "versions": [
+      {
+        "name": "Cedar",
+        "body": "DashLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Pine3",
+        "sparse": true,
+        "foreign": true,
+        "second": 4,
+        "score": 0,
+        "country": 3,
+        "mask": true,
+        "member": true,
+        "tiles": 0,
+        "rights": 1,
+        "forward": 2,
+        "modifiers": 2,
+        "junction": true,
+        "permission": true,
+        "stream": 32
+      },
+      {
+        "name": "Max",
+        "body": "DashLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Dash2",
+        "sparse": true,
+        "foreign": true
+      },
+      {
+        "name": "Speed1",
+        "body": "AheadRegion",
+        "route": 2,
+        "setup": 0,
+        "schedule": -1
+      },
+      {
+        "name": "Cargo2",
+        "body": "AheadRegion",
+        "route": 2,
+        "setup": 0,
+        "schedule": -1,
+        "stock": true
+      }
+    ]
+  },
+  "Beacon4": {
+    "source": "trial-Beacon4.json",
+    "source_sha256": "c86f95d362c0453c9b95711acc25cabb468a192b6937d4cdb6b7d188a86bf8e5",
+    "versions": [
+      {
+        "name": "Wake4",
+        "body": "DashLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Pine3",
+        "sparse": true,
+        "foreign": true,
+        "second": 4,
+        "score": 0,
+        "country": 3,
+        "mask": true,
+        "member": true,
+        "tiles": 0,
+        "rights": 1,
+        "forward": 2,
+        "modifiers": 2,
+        "junction": true,
+        "permission": true,
+        "stream": 32,
+        "wake": 4
+      },
+      {
+        "name": "Cedar",
+        "body": "DashLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Pine3",
+        "sparse": true,
+        "foreign": true,
+        "second": 4,
+        "score": 0,
+        "country": 3,
+        "mask": true,
+        "member": true,
+        "tiles": 0,
+        "rights": 1,
+        "forward": 2,
+        "modifiers": 2,
+        "junction": true,
+        "permission": true,
+        "stream": 32,
+        "wake": 0
+      }
+    ]
+  },
+  "Anchor4": {
+    "source": "trial-Anchor4.json",
+    "source_sha256": "d51ff48a314aad3fc501c9d86e043e407b180e258ceafba5fc79ad149fa60671",
+    "versions": [
+      {
+        "name": "Cedar",
+        "body": "DashLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Pine3",
+        "sparse": true,
+        "foreign": true,
+        "second": 4,
+        "score": 0,
+        "country": 3,
+        "mask": true,
+        "member": true,
+        "tiles": 0,
+        "rights": 1,
+        "forward": 2,
+        "modifiers": 2,
+        "junction": true,
+        "permission": true,
+        "stream": 32,
+        "wake": 0
+      },
+      {
+        "name": "Wake4",
+        "body": "DashLoop",
+        "route": 5,
+        "setup": 2,
+        "schedule": 0,
+        "wide": false,
+        "stem": "Pine3",
+        "sparse": true,
+        "foreign": true,
+        "second": 4,
+        "score": 0,
+        "country": 3,
+        "mask": true,
+        "member": true,
+        "tiles": 0,
+        "rights": 1,
+        "forward": 2,
+        "modifiers": 2,
+        "junction": true,
+        "permission": true,
+        "stream": 32,
+        "wake": 4
+      }
+    ]
+  }
+}

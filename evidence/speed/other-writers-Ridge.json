@@ -1,0 +1,36 @@
+{
+  "checked_minutes": 1440,
+  "resets_7a": 1742,
+  "resets_78": 0,
+  "would_leave_7a": 380,
+  "would_leave_78": 0,
+  "residuals": 0,
+  "first_day_7a": 447,
+  "first_day_78": 0,
+  "by_slot": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      876,
+      0,
+      185,
+      0
+    ],
+    [
+      866,
+      0,
+      195,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "label": "CompleteTide",
+  "code": 4,
+  "recording": false,
+  "mode": "unit",
+  "baseline": "f011d9d5e3d2921417f237a17fc8961910507778354ca68aed0f50cf098408aa",
+  "patch": "7e714f93889631d74afdc8fc26c784aab633efd6440769868a5f38d9edc9fa60",
+  "map": "fbbc2e0d99148c7760e91aee3e70d07a4f3e69e7fe78419de88fbfd4594cb11b",
+  "input_size": 113360,
+  "seconds": 472.97,
+  "exact": true,
+  "checked": 113360,
+  "nodes": 312468058,
+  "buckets": 37006713,
+  "success": 112418,
+  "cap": 416,
+  "sea": 1025,
+  "invalidations": 892
+}

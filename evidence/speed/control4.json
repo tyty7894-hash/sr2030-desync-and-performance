@@ -1,0 +1,81 @@
+{
+  "hours": 983,
+  "first": 1456,
+  "exclusive": 59024,
+  "prog": "f011d9d5e3d2921417f237a17fc8961910507778354ca68aed0f50cf098408aa",
+  "extra_profiling": true,
+  "comparison": [
+    {
+      "category": "all",
+      "windows": 2056,
+      "minutes": 57568,
+      "slot_a_seconds": 550.305059,
+      "slot_b_seconds": 546.6523569,
+      "slot_difference_pct": 0.66819,
+      "band_4h": {
+        "retained": 4000,
+        "low": -0.03417,
+        "high": 1.39195
+      },
+      "band_day": {
+        "retained": 4000,
+        "low": 0.02999,
+        "high": 1.32545
+      }
+    },
+    {
+      "category": "ordinary",
+      "windows": 1232,
+      "minutes": 34496,
+      "slot_a_seconds": 267.6972612,
+      "slot_b_seconds": 264.6973443,
+      "slot_difference_pct": 1.13334,
+      "band_4h": {
+        "retained": 4000,
+        "low": 0.09804,
+        "high": 2.21015
+      },
+      "band_day": {
+        "retained": 4000,
+        "low": 0.15441,
+        "high": 2.12895
+      }
+    },
+    {
+      "category": "middle",
+      "windows": 372,
+      "minutes": 10416,
+      "slot_a_seconds": 99.7537489,
+      "slot_b_seconds": 99.2200239,
+      "slot_difference_pct": 0.53792,
+      "band_4h": {
+        "retained": 4000,
+        "low": -1.24134,
+        "high": 2.46816
+      },
+      "band_day": {
+        "retained": 4000,
+        "low": -1.12991,
+        "high": 2.29823
+      }
+    },
+    {
+      "category": "heavy",
+      "windows": 452,
+      "minutes": 12656,
+      "slot_a_seconds": 182.8540489,
+      "slot_b_seconds": 182.7349887,
+      "slot_difference_pct": 0.06515,
+      "band_4h": {
+        "retained": 4000,
+        "low": -1.10996,
+        "high": 1.12302
+      },
+      "band_day": {
+        "retained": 4000,
+        "low": -1.04118,
+        "high": 1.02109
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "tag": "Beacon4",
+  "minutes": 62478,
+  "start": "2035-01-08 00:00",
+  "end": "2035-02-20 09:17",
+  "wall_seconds": 1214.17954,
+  "file_hash": "0fc6dc19f22cf9f8a36be89262e33255669365174679ae6248523298352fc503",
+  "speed_counts": {
+    "2000": 62478
+  },
+  "checks": 21087,
+  "validation_failures": 0,
+  "checked_bytes": 59296644000,
+  "checked_day": 1440,
+  "extra_writers": [
+    35730,
+    0,
+    824,
+    0
+  ],
+  "calls": 779348,
+  "scope": 553183,
+  "reuses": 458045,
+  "visits": 236409598,
+  "by_name": {
+    "Wake4": {
+      "steps": 31240,
+      "checks": 10400,
+      "failures": 0
+    },
+    "Cedar": {
+      "steps": 31238,
+      "checks": 10687,
+      "failures": 0
+    }
+  },
+  "baseline": "f011d9d5e3d2921417f237a17fc8961910507778354ca68aed0f50cf098408aa",
+  "candidate": "7e714f93889631d74afdc8fc26c784aab633efd6440769868a5f38d9edc9fa60",
+  "timer": "5e37bf771a57155aeda1b96a243edc0d83cb3500b561e6f63e6beb3f19a2b3d9",
+  "cycles": 3024,
+  "width": 20,
+  "measured_minutes": 60480,
+  "per_arm": 30240,
+  "first": 1440,
+  "last": 61919,
+  "tsc_hz": 2208172459,
+  "measured_from": "2035-01-09 00:00",
+  "measured_to": "2035-02-19 23:59",
+  "trailing_excluded": 558,
+  "consistency": {
+    "transitions": 61919,
+    "midnights": 42,
+    "random_changes_at_midnight": 42,
+    "random_changes_between_other_minutes": 0,
+    "next_unit_changes_at_midnight": 21,
+    "next_unit_changes_between_other_minutes": 0
+  },
+  "elapsed": 1166.963762,
+  "midnights": 42,
+  "selection_hash": "e24987d66372ab59c076c798111b190730b8c0070d2b53afc898b8cd07ee9d20",
+  "seed": 492159,
+  "window_order": [
+    "Wake4",
+    "Cedar"
+  ],
+  "validation_padding": 0,
+  "workload": {
+    "raw_gain": 9.2985,
+    "matched_gain": 8.88868,
+    "change_pct": {
+      "main_unit_updates": -0.14758,
+      "other_unit_updates": 0.05432,
+      "route_searches": -0.20597,
+      "route_nodes": 0.1762,
+      "other_map_calls": -0.44231,
+      "midnights": -32.0
+    },
+    "raw_delta_ms_per_window": 17.1444001984127,
+    "adjusted_delta_ms_per_window": 16.420931358565173,
+    "ms_per_extra_event": {
+      "main_unit_updates": 0.0015088411068170467,
+      "other_unit_updates": 0.00013892287127668587,
+      "route_searches": 0.1674629143161282,
+      "route_nodes": 0.00017599473657750598,
+      "other_map_calls": 0.18129400952413732,
+      "midnights": 216.79947585568937
+    },
+    "estimated_deltas_ms": {
+      "main_unit_updates": 0.08418924232617299,
+      "other_unit_updates": -0.0032082270884944966,
+      "route_searches": 0.042530263953302394,
+      "route_nodes": -0.08689478221584926,
+      "other_map_calls": 0.11330875595258583,
+      "midnights": 0.5735435869198131
+    },
+    "method": "Paired Speed 3 minus Speed 4 wall time per window against the six paired count differences. Least squares intercept at equal counts. Evaluate at the pooled average time. Sensitivity check only.",
+    "speed3_counts": {
+      "main_unit_updates": 114330481,
+      "other_unit_updates": 128561876,
+      "route_searches": 372867,
+      "route_nodes": 847343130,
+      "other_map_calls": 427302,
+      "midnights": 25
+    },
+    "speed4_counts": {
+      "main_unit_updates": 114161750,
+      "other_unit_updates": 128631711,
+      "route_searches": 372099,
+      "route_nodes": 848836185,
+      "other_map_calls": 425412,
+      "midnights": 17
+    }
+  },
+  "all": {
+    "category": "all",
+    "windows": 3024,
+    "minutes": 60480,
+    "minutes_per_build": 30240,
+    "wall3": 20.15225575727513,
+    "primary3": 4.685006584543887,
+    "nodes3": 28020.60615079365,
+    "buckets3": 5708.270072751323,
+    "searches3": 12.330257936507936,
+    "visits3": 3780.7698743386245,
+    "clears3": 0.2726896912054363,
+    "secondary3": 1.2097086056824917,
+    "scheduler3": 19.331562744533866,
+    "active3": 19.928222610833597,
+    "gaps3": 0.22403314644153582,
+    "events3": 0.48868258305949175,
+    "seconds3": 29.019248290476188,
+    "days_hour3": 124.05559110163036,
+    "primary_seconds3": 6.746409481743196,
+    "primary_share3": 23.248050446424887,
+    "wall4": 18.437815737433862,
+    "primary4": 3.030430389116846,
+    "nodes4": 28069.979662698413,
+    "buckets4": 5704.6065806878305,
+    "searches4": 12.30486111111111,
+    "visits4": 3775.1901455026455,
+    "clears4": 0.2707458275544326,
+    "secondary4": 1.2074586544143608,
+    "scheduler4": 17.62240885857779,
+    "active4": 18.2208417491738,
+    "gaps4": 0.21697398826006412,
+    "events4": 0.4875034498113365,
+    "seconds4": 26.55045466190476,
+    "days_hour4": 135.59089837980693,
+    "primary_seconds4": 4.363819760328258,
+    "primary_share4": 16.43595115751284,
+    "gain": 9.2985,
+    "reduction": 8.50743,
+    "primary_reduction": 35.31641,
+    "node_change": 0.1762,
+    "node_cost_reduction": 35.43019,
+    "seconds_saved": 2.4687936285714294,
+    "win_pct": 61.93783068783069,
+    "median_gain": 6.21523702349146,
+    "saved_wall_total": 51.8446662
+  }
+}

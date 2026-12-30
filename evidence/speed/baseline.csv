@@ -1,0 +1,7 @@
+version,basis,game_days_per_hour,percent_gain_vs_cargo_2,calculation
+Cargo 2,measured,100.3,0.0,OrchardRepeat: 7 game days divided by total elapsed hours for this version
+Speed 1,measured,114.1,13.8,OrchardRepeat: 7 game days divided by total elapsed hours for this version
+Speed 2 Stable,estimated,120.6,20.2,Speed 1 rate times Ridge pooled Speed1 / Stable elapsed ratio
+Speed 2 Max,measured,123.2,22.9,OrchardRepeat: 7 game days divided by total elapsed hours for this version
+Speed 3 Preview,measured,133.9,33.6,OrchardRepeat: 7 game days divided by total elapsed hours for this version
+Speed 4 Trial,estimated,144.8,44.4,Speed 3 Preview rate times pooled Beacon4 and Anchor4 Speed 3 / Speed 4 elapsed ratio

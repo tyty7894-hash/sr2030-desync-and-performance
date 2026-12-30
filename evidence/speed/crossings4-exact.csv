@@ -1,0 +1,6 @@
+area,requested,owner,region,count,reported_success,reached,large,most_frequent,at_most_frequent,large_at_most_frequent,escorts,ships,origins,entries,percent_of_route_time,time_count,frequent_region,frequent_region_count
+Panama,"393,369",296,Panama,17665,17665,0,7712,"394,373",17597,7712,17639,17,420,1150263631,52.3699,330260404369,Texas,17655
+Suez,"1035,265",8,Nigeria,14,14,1,0,"1035,258",12,0,0,6,5,45798,0.0022,13708182,Israel,14
+Istanbul,"990,205",85,Turkish Straits,1467,1467,1467,2,"990,205",1467,2,1413,38,85,5289304,0.2466,1555172253,Greece,1453
+Singapore,"1468,409",219,Singapore,1,1,1,0,"1468,409",1,0,1,1,1,1125,0.0,287806,Thailand,1
+Central Siberia,"1469,47",106,Central Siberia,9,9,9,9,"1469,47",9,9,0,9,4,875682,0.0399,251873204,South Korea,9

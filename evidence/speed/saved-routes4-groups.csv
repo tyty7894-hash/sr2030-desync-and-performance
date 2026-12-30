@@ -1,0 +1,6 @@
+area,distinct,count,confirmed_unit,allowed_at_start,endpoint,length,all_five,variable,denied_direct,denied_nodes,denied_large,denied_at_limit,denied_median,allowed_direct,allowed_nodes,allowed_large,allowed_at_limit,allowed_median
+Panama,420,17665,17662,0,17665,17665,6113,88,0,25935185,155,3,26689.5,420,404286,0,0,806.0
+Suez,5,14,2,0,13,13,1,3,0,16734,0,0,3349,5,1927,0,0,411
+Istanbul,88,1467,1420,88,1467,1466,15,14,2,3207381,30,0,36209.5,88,372655,2,0,2409.0
+Singapore,1,1,1,1,1,1,1,0,1,1144,0,0,1144,1,1125,0,0,1125
+Central Siberia,4,9,0,0,0,0,0,3,0,713114,4,0,177792.0,4,389758,4,0,96599.5

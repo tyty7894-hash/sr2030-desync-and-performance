@@ -1,0 +1,13 @@
+{
+  "checked": 5979,
+  "clears": 116384,
+  "reused": 54105,
+  "applicable": 57935,
+  "fallback_in_scope": 0,
+  "nonzero": 235,
+  "checked_bytes": 16812948000,
+  "reused_bytes": 152143260000,
+  "validation_minutes": 600,
+  "records": 7237,
+  "ticks_sha256": "e839be26eb9fc158ab904e4bc4b0dd2bb2270c4a3f7d64cd73411dcbf86f85e9"
+}

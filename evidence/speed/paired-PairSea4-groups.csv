@@ -1,0 +1,6 @@
+label,count,old_path,old_path_removed,after_path,repeated_unchanged,repeated_cleared,same_owner,merchant_target,reached
+sampled target,51735,51678,51678,0,45936,45936,51735,51718,37817
+order 14,51735,51678,51678,0,45936,45936,51735,51718,37817
+order 14 at least 15000,13637,13628,13628,0,13204,13204,13637,13637,6670
+order 14 at least 45000,5560,5556,5556,0,5363,5363,5560,5560,1305
+order 14 Texas and Panama,4255,4252,4252,0,4093,4093,4255,4255,0

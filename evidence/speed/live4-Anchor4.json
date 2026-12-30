@@ -1,0 +1,161 @@
+{
+  "tag": "Anchor4",
+  "minutes": 62370,
+  "start": "2035-01-08 00:00",
+  "end": "2035-02-20 07:29",
+  "wall_seconds": 1118.469,
+  "file_hash": "ec14888e78c16e02c23ff721ae034c1976dba6440d7882c6fde6a733f2df0f00",
+  "speed_counts": {
+    "2000": 62370
+  },
+  "checks": 25847,
+  "validation_failures": 0,
+  "checked_bytes": 72681764000,
+  "checked_day": 1440,
+  "extra_writers": [
+    31927,
+    0,
+    846,
+    0
+  ],
+  "calls": 749289,
+  "scope": 515826,
+  "reuses": 424844,
+  "visits": 229677460,
+  "by_name": {
+    "Cedar": {
+      "steps": 31185,
+      "checks": 12968,
+      "failures": 0
+    },
+    "Wake4": {
+      "steps": 31185,
+      "checks": 12879,
+      "failures": 0
+    }
+  },
+  "baseline": "f011d9d5e3d2921417f237a17fc8961910507778354ca68aed0f50cf098408aa",
+  "candidate": "7e714f93889631d74afdc8fc26c784aab633efd6440769868a5f38d9edc9fa60",
+  "timer": "1bd2ffc36d72903901d3df78e6e7f518709d09726b1db9cc5e97d85c9f271e7b",
+  "cycles": 2160,
+  "width": 28,
+  "measured_minutes": 60480,
+  "per_arm": 30240,
+  "first": 1456,
+  "last": 61935,
+  "tsc_hz": 2208179178,
+  "measured_from": "2035-01-09 00:16",
+  "measured_to": "2035-02-20 00:15",
+  "trailing_excluded": 434,
+  "consistency": {
+    "transitions": 61935,
+    "midnights": 43,
+    "random_changes_at_midnight": 43,
+    "random_changes_between_other_minutes": 0,
+    "next_unit_changes_at_midnight": 22,
+    "next_unit_changes_between_other_minutes": 0
+  },
+  "elapsed": 1076.4898714,
+  "midnights": 42,
+  "selection_hash": "746302a4db385f7b2fa8b3a3db449713f798874fc301c9528c101431d2c3696f",
+  "seed": 354991,
+  "window_order": [
+    "Cedar",
+    "Wake4"
+  ],
+  "validation_padding": 16,
+  "workload": {
+    "raw_gain": 6.89286,
+    "matched_gain": 7.38721,
+    "change_pct": {
+      "main_unit_updates": 0.03837,
+      "other_unit_updates": 0.25164,
+      "route_searches": 0.10629,
+      "route_nodes": 0.95258,
+      "other_map_calls": 0.32824,
+      "midnights": 33.33333
+    },
+    "raw_delta_ms_per_window": 16.603900092592596,
+    "adjusted_delta_ms_per_window": 17.75229813045538,
+    "ms_per_extra_event": {
+      "main_unit_updates": 0.004588383682375447,
+      "other_unit_updates": 0.0003103345564522681,
+      "route_searches": 0.26602377242175956,
+      "route_nodes": 0.00014568343720378126,
+      "other_map_calls": -0.0782091819358912,
+      "midnights": 205.047086976168
+    },
+    "estimated_deltas_ms": {
+      "main_unit_updates": -0.09054835316895177,
+      "other_unit_updates": -0.04622720565168063,
+      "route_searches": -0.046554160173807924,
+      "route_nodes": -0.4455686784795847,
+      "other_map_calls": 0.05007560121173033,
+      "midnights": -0.5695752416004667
+    },
+    "method": "Paired Speed 3 minus Speed 4 wall time per window against the six paired count differences. Least squares intercept at equal counts. Evaluate at the pooled average time. Sensitivity check only.",
+    "speed3_counts": {
+      "main_unit_updates": 111100538,
+      "other_unit_updates": 127861385,
+      "route_searches": 355637,
+      "route_nodes": 693516471,
+      "other_map_calls": 421332,
+      "midnights": 18
+    },
+    "speed4_counts": {
+      "main_unit_updates": 111143164,
+      "other_unit_updates": 128183137,
+      "route_searches": 356015,
+      "route_nodes": 700122770,
+      "other_map_calls": 422715,
+      "midnights": 24
+    }
+  },
+  "all": {
+    "category": "all",
+    "windows": 2160,
+    "minutes": 60480,
+    "minutes_per_build": 30240,
+    "wall3": 18.392101448412696,
+    "primary3": 3.7696319781896857,
+    "nodes3": 22933.745734126984,
+    "buckets3": 4887.571891534391,
+    "searches3": 11.760482804232804,
+    "visits3": 3673.95958994709,
+    "clears3": 0.24894107653363834,
+    "secondary3": 1.1008069323866911,
+    "scheduler3": 17.618738461688594,
+    "active3": 18.20256914292156,
+    "gaps3": 0.18953230549113806,
+    "events3": 0.46442018699444976,
+    "seconds3": 26.484626085714286,
+    "days_hour3": 135.92791487216152,
+    "primary_seconds3": 5.428270048593147,
+    "primary_share3": 20.49592858522982,
+    "wall4": 17.206108584656082,
+    "primary4": 2.608362193102718,
+    "nodes4": 23152.208002645504,
+    "buckets4": 4915.974272486773,
+    "searches4": 11.772982804232804,
+    "visits4": 3675.36917989418,
+    "clears4": 0.24913648103962174,
+    "secondary4": 1.1006781080150896,
+    "scheduler4": 16.392380831685927,
+    "active4": 16.962673921758945,
+    "gaps4": 0.24343466289713867,
+    "events4": 0.46394486634779303,
+    "seconds4": 24.77679636190476,
+    "days_hour4": 145.29723485701052,
+    "primary_seconds4": 3.7560415580679134,
+    "primary_share4": 15.159512566535705,
+    "gain": 6.89286,
+    "reduction": 6.44838,
+    "primary_reduction": 30.80592,
+    "node_change": 0.95258,
+    "node_cost_reduction": 31.45883,
+    "seconds_saved": 1.7078297238095246,
+    "win_pct": 59.72222222222222,
+    "median_gain": 4.008582408257066,
+    "saved_wall_total": 35.8644242
+  }
+}

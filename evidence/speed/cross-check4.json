@@ -1,0 +1,21 @@
+{
+  "runs": 2,
+  "verified": 15,
+  "chart_bins": 72,
+  "timer_hz": 10000000,
+  "counts": {
+    "ticks4": 10778722715,
+    "minutes4": 60480,
+    "nodes4": 1548958955,
+    "visits4": 225304914,
+    "calls4": 728114,
+    "route4": 376531666737,
+    "ticks3": 11655813619,
+    "minutes3": 60480,
+    "nodes3": 1540859601,
+    "visits3": 225431019,
+    "calls3": 728504,
+    "route3": 564560398597
+  },
+  "throughput_gain": 8.137243411776552
+}

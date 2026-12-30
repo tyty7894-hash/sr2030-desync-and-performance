@@ -1,0 +1,21 @@
+{
+  "episode_start": "2035-01-26 05:12",
+  "episode_end": "2035-01-27 03:00",
+  "program": "cd6eeb4129c8bcc58c8e8708af0c47c05476c9845ad98a05015e84090e7f52df",
+  "vehicle": "SSN-593 Thresher",
+  "id": "014311DA",
+  "target": "800645E3",
+  "position": [
+    303,
+    277
+  ],
+  "observations": 28194,
+  "paired": 39798,
+  "selected": 3553,
+  "blocked": 3583,
+  "allowed_elsewhere": 10,
+  "large": 1286,
+  "rights_verified": true,
+  "checked_same_request": true,
+  "map_subsets": 128
+}

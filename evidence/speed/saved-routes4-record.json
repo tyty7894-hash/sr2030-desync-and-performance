@@ -1,0 +1,14 @@
+{
+  "calls": 1036,
+  "stats": {
+    "checked": 1036,
+    "nodes": 31043309,
+    "buckets": 5546574,
+    "success": 1035,
+    "cap": 3,
+    "sea": 1036
+  },
+  "same_outputs": true,
+  "earlier": "f316659511f1ae12dd0876134a225c836ab7f1b18af35cccb2e6bbb9a52a2ce1",
+  "tested": "fd9ffd24a7ce888e44c88787d76340e83c34e71a4ee806e227909281feedf86a"
+}

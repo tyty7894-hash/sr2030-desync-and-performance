@@ -1,0 +1,81 @@
+{
+  "tag": "FullTide4",
+  "hash": "89eea1337624d16c612012422c37e46fcac5f9e811dd03b926c0d8cf5c49bb26",
+  "baseline": "f011d9d5e3d2921417f237a17fc8961910507778354ca68aed0f50cf098408aa",
+  "candidate": "7e714f93889631d74afdc8fc26c784aab633efd6440769868a5f38d9edc9fa60",
+  "first": "2035-01-08 00:00",
+  "last": "2035-02-21 01:14",
+  "minutes": 63435,
+  "inputs": 457612,
+  "checked": 282866,
+  "entries": 1371385471,
+  "mismatches": 0,
+  "clears_checked": 55546,
+  "clears_failed": 0,
+  "peak": 300000,
+  "mins_above_threshold": 13159,
+  "mins_above_45000": 4200,
+  "tagged": [
+    {
+      "label": "sampled target",
+      "count": 59311,
+      "old_path": 59259,
+      "old_path_removed": 59259,
+      "after_path": 0,
+      "repeated_unchanged": 52879,
+      "repeated_cleared": 52879,
+      "same_owner": 59311,
+      "merchant_target": 59148,
+      "reached": 47378
+    },
+    {
+      "label": "order 14",
+      "count": 59311,
+      "old_path": 59259,
+      "old_path_removed": 59259,
+      "after_path": 0,
+      "repeated_unchanged": 52879,
+      "repeated_cleared": 52879,
+      "same_owner": 59311,
+      "merchant_target": 59148,
+      "reached": 47378
+    },
+    {
+      "label": "order 14 at least 15000",
+      "count": 12732,
+      "old_path": 12724,
+      "old_path_removed": 12724,
+      "after_path": 0,
+      "repeated_unchanged": 12375,
+      "repeated_cleared": 12375,
+      "same_owner": 12732,
+      "merchant_target": 12732,
+      "reached": 6465
+    },
+    {
+      "label": "order 14 at least 45000",
+      "count": 4111,
+      "old_path": 4108,
+      "old_path_removed": 4108,
+      "after_path": 0,
+      "repeated_unchanged": 4028,
+      "repeated_cleared": 4028,
+      "same_owner": 4111,
+      "merchant_target": 4111,
+      "reached": 0
+    },
+    {
+      "label": "order 14 Texas and Panama",
+      "count": 4111,
+      "old_path": 4108,
+      "old_path_removed": 4108,
+      "after_path": 0,
+      "repeated_unchanged": 4028,
+      "repeated_cleared": 4028,
+      "same_owner": 4111,
+      "merchant_target": 4111,
+      "reached": 0
+    }
+  ],
+  "bursts": 4
+}

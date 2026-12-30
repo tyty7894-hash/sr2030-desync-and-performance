@@ -1,0 +1,18 @@
+{
+  "quiet": {
+    "routes": 31,
+    "visits": 4027,
+    "schedules": 6,
+    "compared": true,
+    "hash": "7e714f93889631d74afdc8fc26c784aab633efd6440769868a5f38d9edc9fa60"
+  },
+  "recording": {
+    "routes": 31,
+    "visits": 4027,
+    "schedules": 6,
+    "compared": true,
+    "hash": "fd9ffd24a7ce888e44c88787d76340e83c34e71a4ee806e227909281feedf86a"
+  },
+  "paired_commands": 32,
+  "all_same": true
+}

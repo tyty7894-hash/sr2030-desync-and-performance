@@ -1,0 +1,33 @@
+name,build,case,seat,scan,commands,loaded,retired_missiles,skips,order,air_route,ship_route,kept_existing_cargo,active_ground_boarded,as_before,full_text
+Speed4Final,Quiet2,observed,Ireland,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,observed,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,observed,Ireland,2034-12-31 18:06,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,observed,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,hide preview,Ireland,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,hide preview,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,hide preview,Ireland,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,hide preview,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,unarmed,Ireland,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,unarmed,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,unarmed,Ireland,2034-12-31 18:06,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,unarmed,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,empty hold,Ireland,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,1,True,True
+Speed4Final,Quiet2,empty hold,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,1,True,True
+Speed4Final,Cargo2,empty hold,Ireland,2034-12-31 18:06,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,1,True,True
+Speed4Final,Cargo2,empty hold,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,1,True,True
+Speed4Final,Quiet2,one minute early,Ireland,2034-12-31 18:27,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,one minute early,Nigeria,2034-12-31 18:27,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,one minute early,Ireland,2034-12-31 18:27,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,one minute early,Nigeria,2034-12-31 18:27,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,24 minutes early,Ireland,2034-12-31 18:04,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,24 minutes early,Nigeria,2034-12-31 18:04,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,24 minutes early,Ireland,2034-12-31 18:04,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,24 minutes early,Nigeria,2034-12-31 18:04,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0,True,True
+Speed4Final,Quiet2,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0,True,True
+Speed4Final,Cargo2,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,0,0x00000000,,,True,0,True,True
+Speed4Final,Cargo2,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,0,0x00000000,,,True,0,True,True
+Speed4Final,Quiet2,deployed moving,Ireland,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Quiet2,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,deployed moving,Ireland,2034-12-31 18:29,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True
+Speed4Final,Cargo2,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0,True,True

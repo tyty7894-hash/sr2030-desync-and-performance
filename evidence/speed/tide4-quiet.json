@@ -1,0 +1,27 @@
+{
+  "phase": "quiet",
+  "programs_match": true,
+  "source_matches": true,
+  "profile_preserved": true,
+  "files": [
+    {
+      "size": 25470878,
+      "sha256": "e95215595bc261319fc63055d20a0a36e899d8493a7b92b2413d9cd562480079"
+    }
+  ],
+  "campaign": {
+    "version": [
+      12,
+      1,
+      1376
+    ],
+    "minute": 2641262,
+    "date": "2035-01-09 05:02",
+    "advanced": 1742,
+    "seed": 1631898638,
+    "unit_records": 125622,
+    "orders": 16,
+    "map_cells": 1406000,
+    "non_spies_with_spy_order": 0
+  }
+}
