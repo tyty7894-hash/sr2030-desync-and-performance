@@ -1,0 +1,92 @@
+[
+  {
+    "phase": "start",
+    "host": {
+      "sha256": "720b90a4343f57026eccd438828e5d615f8cc339505feceb488756a9c92ff9ec",
+      "minute": 2037936,
+      "time": "2033-11-16 05:36",
+      "unit_records": 107507,
+      "eligible": 85593,
+      "spy_groups": 2790,
+      "nominal_agents": 3899,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 331568
+    },
+    "guest": {
+      "sha256": "456c11e605662b7415b8ba4f947736992ee06ff1db4f3942c087fd76018c17e0",
+      "minute": 2037936,
+      "time": "2033-11-16 05:36",
+      "unit_records": 107507,
+      "eligible": 85595,
+      "spy_groups": 2791,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 331568
+    },
+    "shared": 85589,
+    "reassignments": 18,
+    "changedPayloads": 1376,
+    "positions": 312,
+    "changedParents": 9,
+    "regional": 275,
+    "land": 0,
+    "cash": 213,
+    "countries": 54,
+    "unit": "0x80050EFC",
+    "sample": {
+      "host": {
+        "owner": 139,
+        "design": 349,
+        "order": 0
+      },
+      "guest": {
+        "owner": 104,
+        "design": 680,
+        "order": 0
+      }
+    }
+  },
+  {
+    "phase": "end",
+    "host": {
+      "sha256": "94017713033957af270e0e7ef8a59c4da9f7ca0056dcbafbf5798e64d6a00bc4",
+      "minute": 2039091,
+      "time": "2033-11-17 00:51",
+      "unit_records": 107599,
+      "eligible": 85678,
+      "spy_groups": 2782,
+      "nominal_agents": 3899,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 331827
+    },
+    "guest": {
+      "sha256": "0806c4938546e9fd674fa2a1cdd2fcfc9e41c33c068c97c4a728a07b043f7911",
+      "minute": 2039091,
+      "time": "2033-11-17 00:51",
+      "unit_records": 107589,
+      "eligible": 85670,
+      "spy_groups": 2785,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 331815
+    },
+    "shared": 85635,
+    "reassignments": 105,
+    "changedPayloads": 3286,
+    "positions": 481,
+    "changedParents": 118,
+    "regional": 275,
+    "land": 2,
+    "cash": 266,
+    "countries": 68,
+    "unit": "0x80050EFC",
+    "sample": {
+      "host": null,
+      "guest": null
+    }
+  }
+]

@@ -1,0 +1,9 @@
+pair,academy_id,owner,slot,host_count,peer_count,host_if_evaluated,peer_if_evaluated,host_merge_id,peer_merge_id,host_result_or_shortfall,peer_result_or_shortfall
+646,0x80003DA0,67,2,49,50,create,skip,,,1,0
+672,0x80001A64,238,0,49,50,merge,skip,0x8002EF0F,,2.0,0
+791,0x80003DA0,67,2,49,50,merge,skip,0x80030305,,2.0,0
+879,0x800046E2,69,5,50,49,skip,merge,,0x800386BE,0,15.0
+879,0x8000588F,253,5,50,49,skip,merge,,0x80037DD3,0,29.0
+917,0x80006B59,67,2,49,49,merge,merge,0x80036901,0x80036901,3.0,3.0
+1023,0x80004A0E,32,2,49,49,merge,merge,0x8003F999,0x8003F999,4.0,4.0
+1023,0x80006324,241,2,49,49,create,create,,,1,1

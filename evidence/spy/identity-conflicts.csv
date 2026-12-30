@@ -1,0 +1,124 @@
+pair,id,host_owner,host_design,friend_owner,friend_design
+1415-start,0x80050EC6,Missouri,8515,Thailand,20301
+1415-start,0x80050EC7,Japan,20301,Missouri,8515
+1415-start,0x80050EC9,West Ukraine,20305,Japan,20301
+1415-start,0x80050ECA,Greece,20305,West Ukraine,20305
+1415-start,0x80050ECB,Philippines,20301,Greece,20305
+1415-start,0x80050ECC,Japan,20301,Philippines,20301
+1415-start,0x80050ECD,Occitania,680,Japan,20301
+1415-start,0x80050ED0,Ecuador,331,Occitania,680
+1415-start,0x80050ED3,Occitania,680,Ecuador,331
+1415-start,0x80050ED6,Sweden,20301,Occitania,680
+1415-start,0x80050ED7,Indonesia,349,Sweden,20301
+1415-start,0x80050ED8,Slovakia,349,Indonesia,349
+1415-start,0x80050ED9,West Ukraine,8554,Slovakia,349
+1415-start,0x80050EEE,Southern German,349,Nicaragua,349
+1415-start,0x80050EEF,Malaysia,20301,Southern German,349
+1415-start,0x80050EF0,Ontario,349,Malaysia,20301
+1415-start,0x80050EF1,North Caucasus,680,Ontario,349
+1415-start,0x80050EFC,Bulgaria,349,North Caucasus,680
+1416-end,0x80005B42,Greece,21702,Occitania,21702
+1416-end,0x80007646,Greece,21057,Occitania,21057
+1416-end,0x80050EC6,Missouri,8515,Thailand,20301
+1416-end,0x80050EC7,Japan,20301,Missouri,8515
+1416-end,0x80050EC9,West Ukraine,20305,Japan,20301
+1416-end,0x80050ECA,Greece,20305,West Ukraine,20305
+1416-end,0x80050ECB,Philippines,20301,Greece,20305
+1416-end,0x80050ECC,Japan,20301,Philippines,20301
+1416-end,0x80050ED7,Indonesia,349,Sweden,20301
+1416-end,0x80050ED8,Slovakia,349,Indonesia,349
+1416-end,0x80050ED9,West Ukraine,8554,Slovakia,349
+1416-end,0x80050EEE,Southern German,349,Nicaragua,349
+1416-end,0x80050EEF,Malaysia,20301,Southern German,349
+1416-end,0x80050EF0,Ontario,349,Malaysia,20301
+1416-end,0x80050F7B,St Petersburg,20301,Switzerland,349
+1416-end,0x80050F88,South Africa,20305,West Ukraine,20305
+1416-end,0x80050F8A,Ecuador,331,South Africa,20305
+1416-end,0x80050F8B,Ecuador,331,South Africa,20305
+1416-end,0x80050F8D,South Africa,20305,Ecuador,331
+1416-end,0x80050F8E,South Africa,20305,Ecuador,331
+1416-end,0x80050F94,Denmark,349,South Africa,20305
+1416-end,0x80050F95,Uganda,20301,Mozambique,20301
+1416-end,0x80050F96,Sri Lanka,20305,Denmark,349
+1416-end,0x80050F97,Mozambique,20301,Uganda,20301
+1416-end,0x80050F99,West Ukraine,20305,Sri Lanka,20305
+1416-end,0x80050F9A,West Ukraine,20305,Mozambique,20301
+1416-end,0x80050F9B,South Africa,20305,Japan,20301
+1416-end,0x80050F9C,South Africa,20305,West Ukraine,20305
+1416-end,0x80050F9D,South Africa,20305,West Ukraine,20305
+1416-end,0x80050F9F,West Ukraine,20305,South Africa,20305
+1416-end,0x80050FA0,Rajasthan,20301,South Africa,20305
+1416-end,0x80050FA2,Japan,20305,South Africa,20305
+1416-end,0x80050FA3,South Africa,20305,West Ukraine,20305
+1416-end,0x80050FA4,Nigeria,20301,Rajasthan,20301
+1416-end,0x80050FA5,Nigeria,20301,South Africa,20305
+1416-end,0x80050FA6,Nigeria,20301,Japan,20305
+1416-end,0x80050FA7,Nigeria,20301,South Africa,20305
+1416-end,0x80050FA8,South Africa,20305,Nigeria,20301
+1416-end,0x80050FA9,West Ukraine,20305,Nigeria,20301
+1416-end,0x80050FAA,West Ukraine,20305,Nigeria,20301
+1416-end,0x80050FAB,South Africa,20305,Nigeria,20301
+1416-end,0x80050FAD,South Africa,20305,West Ukraine,20305
+1416-end,0x80050FAE,South Africa,20305,West Ukraine,20305
+1416-end,0x80050FB0,Madrid,349,South Africa,20305
+1416-end,0x80050FB1,Thailand,20301,South Africa,20305
+1416-end,0x80050FB3,Sri Lanka,20305,South Africa,20305
+1416-end,0x80050FB4,Argentina,349,Madrid,349
+1416-end,0x80050FB5,Guatemala,349,Thailand,20301
+1416-end,0x80050FB6,Portugal,349,South Africa,20305
+1416-end,0x80050FB7,Japan,20301,Sri Lanka,20305
+1416-end,0x80050FB8,Panama,349,Argentina,349
+1416-end,0x80050FBA,Rajasthan,20305,Portugal,349
+1416-end,0x80050FBB,South Africa,20305,Japan,20301
+1416-end,0x80050FBC,Rajasthan,20305,Panama,349
+1416-end,0x80050FBF,South Africa,20305,Rajasthan,20305
+1416-end,0x80050FC2,Rajasthan,20305,South Africa,20305
+1416-end,0x80050FC3,Rajasthan,20305,South Africa,20305
+1416-end,0x80050FC5,Argentina,20305,Rajasthan,20305
+1416-end,0x80050FC7,Rajasthan,20305,Argentina,20305
+1416-end,0x80050FD0,South Africa,20305,Rajasthan,20305
+1416-end,0x80050FD1,Uganda,20301,South Africa,20305
+1416-end,0x80050FD2,Rajasthan,20305,Uganda,20301
+1416-end,0x80050FD5,Japan,20305,Rajasthan,20305
+1416-end,0x80050FD6,Argentina,20305,Japan,20305
+1416-end,0x80050FD7,Thailand,20301,Argentina,20305
+1416-end,0x80050FD8,South Africa,20305,Thailand,20301
+1416-end,0x80050FD9,Argentina,20305,South Africa,20305
+1416-end,0x80050FDB,Rajasthan,20305,Argentina,20305
+1416-end,0x80050FDC,Thailand,20301,Rajasthan,20305
+1416-end,0x80050FDD,Argentina,20305,Thailand,20301
+1416-end,0x80050FDE,South Africa,20305,Argentina,20305
+1416-end,0x80050FDF,Greece,20305,South Africa,20305
+1416-end,0x80050FE0,South Africa,20305,Greece,20305
+1416-end,0x80050FE2,Nigeria,20301,South Africa,20305
+1416-end,0x80050FE4,Argentina,20305,Nigeria,20301
+1416-end,0x80050FED,Rajasthan,20305,Occitania,680
+1416-end,0x80050FEE,Rajasthan,20305,Occitania,680
+1416-end,0x80050FF3,Occitania,680,Rajasthan,20305
+1416-end,0x80050FF4,Occitania,680,Rajasthan,20305
+1416-end,0x80050FF7,Nigeria,20301,South Africa,20305
+1416-end,0x80050FF8,Hindustan,20301,Nigeria,20301
+1416-end,0x80050FF9,Thailand,20301,Hindustan,20301
+1416-end,0x80050FFB,Rajasthan,20305,Thailand,20301
+1416-end,0x80050FFC,North Caucasus,680,Rajasthan,20305
+1416-end,0x8005100B,Naples,20301,Occitania,680
+1416-end,0x8005100D,South Africa,20305,Naples,20301
+1416-end,0x8005100E,Rajasthan,20305,South Africa,20305
+1416-end,0x8005100F,Occitania,680,Rajasthan,20305
+1416-end,0x80051012,Rajasthan,20301,Occitania,680
+1416-end,0x80051014,Hindustan,20305,Rajasthan,20301
+1416-end,0x80051015,Argentina,20305,Hindustan,20305
+1416-end,0x80051016,Rajasthan,20301,Argentina,20305
+1416-end,0x8005101B,South Korea,8674,South Korea,8790
+1416-end,0x8005101C,Rajasthan,20301,South Korea,8674
+1416-end,0x8005101D,Argentina,20305,Rajasthan,20301
+1416-end,0x8005101E,Occitania,349,Argentina,20305
+1416-end,0x8005101F,Iran,8501,Occitania,349
+1416-end,0x80051020,Iran,8517,Iran,8501
+1416-end,0x80051021,Iran,8516,Iran,8517
+1416-end,0x80051022,Occitania,680,Iran,8516
+1416-end,0x80051023,Occitania,680,Serbia,57
+1416-end,0x80051024,Occitania,680,North Caucasus,680
+1416-end,0x80051025,Occitania,680,North Caucasus,680
+1416-end,0x80051026,Occitania,680,North Caucasus,680
+1416-end,0x80051027,Occitania,680,North Caucasus,680

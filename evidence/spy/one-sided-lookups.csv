@@ -1,0 +1,5 @@
+time,serial,command,issuer,subject,kind,host_selected,host_owner,host_design,friend_selected,friend_owner,friend_design
+2033-11-16 09:27,0x0147AC91,0x164,Bulgaria,0x80050F67,full,0x80050F67,Bulgaria,349,unobserved,,
+2033-11-16 09:27,0x0147AC92,0x161,Bulgaria,0x80050F67,short,0x80050F67,Bulgaria,349,unobserved,,
+2033-11-16 13:13,0x0147B179,0x164,Bulgaria,0x80050F7C,full,0x80050F7C,Bulgaria,349,unobserved,,
+2033-11-16 13:13,0x0147B17A,0x161,Bulgaria,0x80050F7C,short,0x80050F7C,Bulgaria,349,unobserved,,
