@@ -1,0 +1,19 @@
+sample,id,owner,model,location,live_reserve,eligible,scheduled,parent,children
+December 28 autosave,0x01024256,Philippines,OV-10 Bronco Upgrade,"(1571, 341)",1,True,True,0x00000000,0x80040C5F
+December 28 autosave,0x01105E35,Philippines,OV-10 Bronco Upgrade,"(1571, 341)",1,True,True,0x00000000,0x8004383B
+December 28 autosave,0x0121A961,Philippines,OV-10 Bronco Upgrade,"(1571, 341)",1,True,True,0x00000000,0x8004076D
+December 28 autosave,0x80040C5F,Philippines,P3T Sea Eagle,"(0, 0)",0,False,True,0x01024256,
+December 28 autosave,0x8004383B,Philippines,P3T Sea Eagle,"(0, 0)",0,False,True,0x01105E35,
+December 28 autosave,0x8004076D,Philippines,P3T Sea Eagle,"(0, 0)",0,False,True,0x0121A961,
+December 28 autosave,0x8000EE87,Philippines,LST-542 Chelan County,"(1571, 342)",0,True,True,0x00000000,0x0115EF4B 0x0152D1C2
+Ireland save,0x01024256,Philippines,OV-10 Bronco Upgrade,"(0, 0)",0,True,True,0x8000EE87,
+Ireland save,0x01105E35,Philippines,OV-10 Bronco Upgrade,"(0, 0)",0,True,True,0x8000EE87,
+Ireland save,0x0121A961,Philippines,OV-10 Bronco Upgrade,"(0, 0)",0,True,True,0x8000EE87,
+Ireland save,0x8000EE87,Philippines,LST-542 Chelan County,"(1570, 344)",0,True,True,0x00000000,0x01024256 0x010C7847 0x01105E35 0x0121A961 0x013390C7
+Nigeria save,0x01024256,Philippines,OV-10 Bronco Upgrade,"(1572, 360)",0,True,True,0x00000000,0x80040C5F
+Nigeria save,0x01105E35,Philippines,OV-10 Bronco Upgrade,"(1572, 360)",0,True,True,0x00000000,0x8004383B
+Nigeria save,0x0121A961,Philippines,OV-10 Bronco Upgrade,"(1572, 360)",0,True,True,0x00000000,0x8004076D
+Nigeria save,0x80040C5F,Philippines,P3T Sea Eagle,"(0, 0)",0,False,True,0x01024256,
+Nigeria save,0x8004383B,Philippines,P3T Sea Eagle,"(0, 0)",0,False,True,0x01105E35,
+Nigeria save,0x8004076D,Philippines,P3T Sea Eagle,"(0, 0)",0,False,True,0x0121A961,
+Nigeria save,0x8000EE87,Philippines,LST-542 Chelan County,"(1571, 342)",0,True,True,0x00000000,0x010C7847 0x013390C7

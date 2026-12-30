@@ -1,0 +1,53 @@
+tag,measure,host,friend,frames_differ,first,last
+1,frame entry,30261,30261,0,,
+2,after orders,30240,30240,0,,
+3,after updates,30240,30240,1172,2034-04-07 03:49,2034-04-08 00:50
+4,after environment,30240,30240,1172,2034-04-07 03:49,2034-04-08 00:50
+5,frame end,30261,30261,1172,2034-04-07 03:49,2034-04-08 00:50
+6,daily sample,21,21,0,,
+7,daily facilities,21,21,0,,
+8,visits,97906,97907,1262,2034-04-07 03:49,2034-04-08 00:50
+9,spy rolls,358821,358821,0,,
+10,command,75713,75713,0,,
+11,arguments,72509,72509,0,,
+12,short recipient,23745,23744,1,2034-04-05 09:26,2034-04-05 09:26
+13,full recipient,23745,23744,1,2034-04-05 09:26,2034-04-05 09:26
+14,exposure,328613,328613,0,,
+15,capture,35,35,0,,
+16,split,490,490,0,,
+17,return merge,404,404,0,,
+18,return without merge,124,124,0,,
+19,academy merge,30,30,0,,
+20,academy replacement,12,12,0,,
+21,counter store with visit context,4199,4199,27,2034-04-07 03:49,2034-04-08 00:04
+22,automatic ID with visit context,3777,3777,11,2034-04-07 03:49,2034-04-08 00:04
+23,daily region,7392,7392,0,,
+24,cargo change,1497,1496,4,2034-04-07 03:32,2034-04-07 22:38
+25,deployment,3070,3070,0,,
+26,spy entry,234746,234746,1172,2034-04-07 03:49,2034-04-08 00:50
+27,applied orders,48781,48778,2,2034-04-05 09:26,2034-04-07 03:49
+28,seat command,0,0,0,,
+29,activity,30261,30261,0,,
+30,random stores,417940,417940,0,,
+31,random write,0,0,0,,
+32,near due,1,0,1,2034-04-01 00:24,2034-04-01 00:24
+33,schedule,1451520,1451520,1262,2034-04-07 03:49,2034-04-08 00:50
+34,route,23675,23674,1,2034-04-07 03:49,2034-04-07 03:49
+35,secondary route,5447,5447,0,,
+36,unit state,97906,97907,1262,2034-04-07 03:49,2034-04-08 00:50
+37,escort resolution,70,70,0,,
+38,escort local context,70,70,70,2034-03-18 03:49,2034-04-07 12:52
+39,escort target,140824,140824,0,,
+40,first escort movement,96336,96336,0,,
+41,first escort state,96336,96336,0,,
+derived,explicit ID,61,1477,884,2034-03-18 01:51,2034-04-07 23:59
+derived,random states,151284,151284,0,,
+derived,counter values,151284,151284,0,,
+derived,visitation order only,97906,97907,1262,2034-04-07 03:49,2034-04-08 00:50
+derived,cargo assignment only,1497,1496,1,2034-04-07 03:32,2034-04-07 03:32
+derived,spy entry without visit rank,234746,234746,0,,
+derived,follow movement outcomes,70,70,0,,
+derived,ordered common stream,,,1264,2034-04-05 09:26,2034-04-08 00:50
+derived,counter store without visit rank,4199,4199,0,,
+derived,automatic ID without visit rank,3777,3777,0,,
+derived,cargo write without visit rank,1497,1496,1,2034-04-07 03:32,2034-04-07 03:32

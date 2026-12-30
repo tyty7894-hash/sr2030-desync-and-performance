@@ -1,0 +1,122 @@
+{
+  "layout": "0x10007",
+  "marker": "0x0",
+  "seed": 1631898638,
+  "delay": 25,
+  "regions": [
+    168,
+    8
+  ],
+  "first_minute": 2213331,
+  "last_frame_minute": 2243570,
+  "minute_frames": 30240,
+  "daily_frames": 21,
+  "sha256": [
+    "4e0b7862e16f6968d19b0601f1364e9e2f115af692477eb37c9b6219baf74567",
+    "6755c42a9e5b3afd669e319db7e5809c37fe8cd90ded360859cf1f36353a03c6"
+  ],
+  "orders_off_due_minute": [
+    0,
+    0
+  ],
+  "first_unequal_cargo_frame_excess": [
+    {
+      "side": "host",
+      "unit": "0x014E594E",
+      "carrier": "0x8000F85E",
+      "count": 1
+    }
+  ],
+  "comparisons": {
+    "orders": {
+      "host": 75713,
+      "guest": 75713,
+      "different_frames": 0,
+      "first_minute": null
+    },
+    "arguments": {
+      "host": 72509,
+      "guest": 72509,
+      "different_frames": 0,
+      "first_minute": null
+    },
+    "short_recipient": {
+      "host": 23745,
+      "guest": 23744,
+      "different_frames": 1,
+      "first_minute": 2239766
+    },
+    "full_recipient": {
+      "host": 23745,
+      "guest": 23744,
+      "different_frames": 1,
+      "first_minute": 2239766
+    },
+    "cargo_links": {
+      "host": 1497,
+      "guest": 1496,
+      "different_frames": 1,
+      "first_minute": 2242292
+    },
+    "deployments": {
+      "host": 3070,
+      "guest": 3070,
+      "different_frames": 0,
+      "first_minute": null
+    },
+    "applied_orders": {
+      "host": 48781,
+      "guest": 48778,
+      "different_frames": 2,
+      "first_minute": 2239766
+    },
+    "order_digest": {
+      "host": 30261,
+      "guest": 30261,
+      "different_frames": 0,
+      "first_minute": null
+    },
+    "schedule": {
+      "host": 1451520,
+      "guest": 1451520,
+      "different_frames": 1262,
+      "first_minute": 2242309
+    },
+    "routes": {
+      "host": 23675,
+      "guest": 23674,
+      "different_frames": 1,
+      "first_minute": 2242309
+    },
+    "unit_state": {
+      "host": 97906,
+      "guest": 97907,
+      "different_frames": 1262,
+      "first_minute": 2242309
+    },
+    "escort_resolution": {
+      "host": 70,
+      "guest": 70,
+      "different_frames": 0,
+      "first_minute": null
+    },
+    "automatic_ids": {
+      "host": 3777,
+      "guest": 3777,
+      "different_frames": 0,
+      "first_minute": null
+    },
+    "random_words": {
+      "host": 151284,
+      "guest": 151284,
+      "different_frames": 0,
+      "first_minute": null
+    },
+    "unit_counter": {
+      "host": 151284,
+      "guest": 151284,
+      "different_frames": 0,
+      "first_minute": null
+    }
+  }
+}

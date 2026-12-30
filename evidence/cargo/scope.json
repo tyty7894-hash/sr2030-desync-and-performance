@@ -1,0 +1,23 @@
+{
+  "campaign": 1631898638,
+  "time": "2035-01-01 00:51",
+  "common_identity": 97966,
+  "other_shared_id_conflicts": 0,
+  "guest_random_steps_minus_host": -691,
+  "eligible_differences": {
+    "checked": 242,
+    "checksum": 241,
+    "position": 172,
+    "nominal": 3,
+    "parent": 3,
+    "movement": 45,
+    "order": 0,
+    "action_time": 149
+  },
+  "checked_countries": 42,
+  "position_countries": 36,
+  "regional_records_different": 263,
+  "regional_ranges_different": 786,
+  "raw_only_ireland": 2,
+  "raw_only_nigeria": 4
+}

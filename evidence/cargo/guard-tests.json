@@ -1,0 +1,29 @@
+{
+  "guard_cases": 9216,
+  "writer": [
+    {
+      "mode": "CargoPlay",
+      "host": true,
+      "frames": 0,
+      "writes": 0
+    },
+    {
+      "mode": "CargoPlay",
+      "host": false,
+      "frames": 0,
+      "writes": 0
+    },
+    {
+      "mode": "CargoRecord",
+      "host": true,
+      "frames": 1441,
+      "writes": 1441
+    },
+    {
+      "mode": "CargoRecord",
+      "host": false,
+      "frames": 1441,
+      "writes": 1441
+    }
+  ]
+}

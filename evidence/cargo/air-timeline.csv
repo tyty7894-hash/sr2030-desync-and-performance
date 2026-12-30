@@ -1,0 +1,44 @@
+minute,time,phase,commands,same_command,same_cargo,same_schedule,same_visits,same_unit_checks,same_rng,same_counter,visits_host,visits_guest,different
+2483355,2034-09-21 13:15,1,0,True,True,True,True,True,True,True,60675,60675,
+2483499,2034-09-21 15:39,1,2,True,True,True,True,True,True,True,7903,7903,
+2484139,2034-09-22 02:19,1,2,True,True,True,True,True,True,True,5083,5083,
+2484147,2034-09-22 02:27,1,0,True,True,True,True,True,True,True,8642,8642,
+2484165,2034-09-22 02:45,1,0,True,True,True,True,True,True,True,3967,3967,
+2484168,2034-09-22 02:48,1,65,True,True,True,True,True,True,True,2601,2601,
+2484175,2034-09-22 02:55,1,3,True,True,True,True,True,True,True,4559,4559,
+2615043,2034-12-22 00:03,1,10,True,True,True,True,True,True,True,4888,4888,short recipient | full recipient | applied orders | route
+2615044,2034-12-22 00:04,1,0,True,True,True,True,True,True,True,5359,5359,
+2628000,2034-12-31 00:00,2,0,True,True,True,True,True,True,True,0,0,
+2628000,2034-12-31 00:00,1,0,True,True,True,True,True,True,True,5175,5175,
+2629085,2034-12-31 18:05,1,0,True,True,True,True,True,True,True,5600,5600,
+2629086,2034-12-31 18:06,1,0,True,False,True,True,True,True,True,6981,6981,cargo change
+2629087,2034-12-31 18:07,1,0,True,True,False,False,False,True,True,4686,4695,after updates | after environment | frame end | visits | spy entry | schedule | unit state
+2629088,2034-12-31 18:08,1,0,True,True,False,False,False,True,True,6032,6041,after updates | after environment | frame end | visits | spy entry | schedule | unit state
+2629089,2034-12-31 18:09,1,0,True,True,False,True,True,True,True,4914,4914,schedule
+2629090,2034-12-31 18:10,1,0,True,True,False,True,True,True,True,6137,6137,schedule
+2629091,2034-12-31 18:11,1,0,True,True,False,True,True,True,True,5729,5729,schedule
+2629092,2034-12-31 18:12,1,0,True,True,False,True,True,True,True,5075,5075,schedule
+2629093,2034-12-31 18:13,1,0,True,True,False,True,True,True,True,4766,4766,schedule
+2629094,2034-12-31 18:14,1,0,True,True,False,True,True,True,True,7825,7825,schedule
+2629095,2034-12-31 18:15,1,0,True,True,False,True,True,True,True,4925,4925,schedule
+2629096,2034-12-31 18:16,1,0,True,True,False,True,True,True,True,5196,5196,schedule
+2629097,2034-12-31 18:17,1,0,True,True,False,True,True,True,True,5610,5610,schedule
+2629098,2034-12-31 18:18,1,0,True,True,False,True,True,True,True,6075,6075,schedule
+2629099,2034-12-31 18:19,1,0,True,True,False,True,True,True,True,4687,4687,schedule
+2629100,2034-12-31 18:20,1,0,True,True,False,True,True,True,True,6407,6407,schedule
+2629101,2034-12-31 18:21,1,0,True,True,False,True,True,True,True,4928,4928,schedule
+2629102,2034-12-31 18:22,1,0,True,True,False,True,True,True,True,5160,5160,schedule
+2629103,2034-12-31 18:23,1,0,True,True,False,True,True,True,True,5833,5833,schedule
+2629104,2034-12-31 18:24,1,0,True,True,False,True,True,True,True,5127,5127,schedule
+2629105,2034-12-31 18:25,1,0,True,True,False,False,False,False,True,4586,4577,after updates | after environment | frame end | visits | spy rolls | exposure | spy entry | random stores | schedule | unit state
+2629106,2034-12-31 18:26,1,0,True,True,False,True,True,False,True,7608,7608,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | spy entry | random stores | schedule
+2629107,2034-12-31 18:27,1,0,True,True,False,True,True,False,True,5136,5136,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | spy entry | random stores | schedule
+2629108,2034-12-31 18:28,1,19,True,True,False,False,False,False,True,5555,5563,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | spy entry | applied orders | random stores | schedule | route | secondary route | unit state
+2629109,2034-12-31 18:29,1,0,True,True,False,False,False,True,True,6208,6210,after updates | after environment | frame end | visits | spy entry | schedule | unit state
+2629110,2034-12-31 18:30,1,0,True,True,False,False,False,True,True,5678,5681,after updates | after environment | frame end | visits | spy entry | schedule | unit state
+2629177,2034-12-31 19:37,1,0,True,True,False,False,False,False,True,4539,4541,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | counter store | ID | cargo change | spy entry | random stores | schedule | unit state
+2629234,2034-12-31 20:34,1,0,True,True,False,False,False,False,True,6560,6561,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | return merge | spy entry | random stores | schedule | unit state
+2629440,2035-01-01 00:00,2,0,True,True,True,True,True,False,True,0,0,frame entry | frame end | daily sample | daily facilities | academy replacement | counter store | ID | daily region | random stores
+2629440,2035-01-01 00:00,1,0,True,True,False,False,False,False,True,5195,5183,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | spy entry | random stores | schedule | unit state
+2629441,2035-01-01 00:01,1,0,True,True,False,False,False,False,True,4413,4403,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | spy entry | random stores | schedule | unit state
+2629490,2035-01-01 00:50,1,0,True,True,False,False,False,False,True,7180,7188,frame entry | after orders | after updates | after environment | frame end | visits | spy rolls | exposure | spy entry | random stores | schedule | unit state

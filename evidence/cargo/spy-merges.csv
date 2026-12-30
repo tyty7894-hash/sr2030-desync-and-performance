@@ -1,0 +1,4 @@
+time,merged_on,source,destination,destination_host_strength,destination_guest_strength,source_strength
+2034-12-31 20:34,Nigeria,0x8006057E,0x800625CA,18.0,24.0,6.0
+2034-12-31 22:30,Nigeria,0x80061A51,0x8005BD02,6.0,12.0,6.0
+2035-01-01 00:49,Ireland,0x800622B7,0x80062B2B,18.0,12.0,6.0

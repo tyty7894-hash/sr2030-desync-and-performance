@@ -1,0 +1,52 @@
+{
+  "Ireland": {
+    "eligible": 89379,
+    "spy_kind": 2811,
+    "strength": 3900.0,
+    "spy_order_errors": 0,
+    "queued_ordinary": 7,
+    "rng": [
+      "0xF7AC1F9C",
+      "0xE7F6E561"
+    ],
+    "counter": 357664
+  },
+  "Nigeria": {
+    "eligible": 89379,
+    "spy_kind": 2811,
+    "strength": 3900.0,
+    "spy_order_errors": 0,
+    "queued_ordinary": 7,
+    "rng": [
+      "0xF7AC1F9C",
+      "0xE7F6E561"
+    ],
+    "counter": 357664
+  },
+  "shared": {
+    "eligible": 89379,
+    "matching_identities": 89379,
+    "host_only": 0,
+    "guest_only": 0,
+    "different": {
+      "region_design": 0,
+      "coords": 9,
+      "checked_bytes": 14,
+      "checksum": 14,
+      "order": 1,
+      "movement": 1,
+      "parent": 0,
+      "stamp": 6,
+      "strength": 0
+    },
+    "different_spies": 0,
+    "queue_match": true,
+    "different_regions": {
+      "0": "0",
+      "237": "Argentina",
+      "239": "Brazil"
+    },
+    "log_unit_errors": 13,
+    "log_regional_errors": 6
+  }
+}

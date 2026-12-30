@@ -1,0 +1,9 @@
+build,issuing_side,interval_state,expected_output,commands,arguments,matched_records,reference_records,missing_secondary_route_records,all_selected_equal,early_pickups
+Cargo1,True,host,Ireland,19,19,89,93,4,False,3
+Cargo1,True,guest,Ireland,19,19,89,93,4,False,3
+Cargo1,False,host,Nigeria,19,19,81,81,0,True,0
+Cargo1,False,guest,Nigeria,19,19,81,81,0,True,0
+Cargo2,True,host,Nigeria,19,19,81,81,0,True,0
+Cargo2,True,guest,Nigeria,19,19,81,81,0,True,0
+Cargo2,False,host,Nigeria,19,19,81,81,0,True,0
+Cargo2,False,guest,Nigeria,19,19,81,81,0,True,0

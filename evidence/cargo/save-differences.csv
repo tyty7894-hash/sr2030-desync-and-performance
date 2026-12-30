@@ -1,0 +1,252 @@
+id,country,design,host_location,guest_location,host_parent,guest_parent,host_strength,guest_strength,checked,checksum,position,nominal,parent,movement,order,action_time
+0x01001AF6,Poland,AOE Large Civ Cargo,"(916, 129)","(916, 129)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x0100229C,Southern China,Type 039A Hangor,"(1586, 277)","(1585, 276)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x010032E2,Volgograd,SSN-971U Akula II,"(365, 283)","(365, 283)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x010043F6,Connecticut,CGN-9 Long Beach,"(436, 288)","(439, 288)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x010044AF,South Korea,S-120 Type 214,"(1608, 222)","(1608, 223)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x010044B0,South Korea,S-120 Type 214,"(1581, 214)","(1581, 214)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x010048F2,West Germany,S-347 Atilay,"(693, 12)","(693, 12)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x01014B9A,Iran,Mowj,"(1133, 266)","(1133, 266)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x010225C0,Japan,SS-601 Kaigan,"(1700, 212)","(1699, 212)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01024256,Philippines,OV-10 Bronco Upgrade,"(0, 0)","(1572, 360)",0x8000EE87,0x00000000,18.0,18.0,True,True,True,False,True,True,False,False
+0x0103E7D0,New South Wales,S-71 Collins,"(1780, 553)","(1781, 552)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0103F20D,Texas,SSN-593 Thresher,"(114, 574)","(115, 573)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01044196,Türkiye,S-347 Atilay,"(990, 205)","(990, 205)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,True
+0x010461A4,South Korea,DD-975 Choong Moo,"(1596, 213)","(1597, 212)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x0104BD46,West Germany,F171 Kedah OPV,"(828, 99)","(827, 99)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x0104ED40,Poland,AOE Large Civ Cargo,"(916, 129)","(916, 129)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x0104F9D2,Poland,F-620 Kaszub,"(908, 112)","(910, 113)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x0106E7D9,West Germany,S-347 Atilay,"(811, 64)","(811, 64)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x01087FBD,West Germany,S-347 Atilay,"(825, 19)","(824, 20)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x0109F393,Southern China,Type 039A Hangor,"(1564, 293)","(1563, 294)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x010A57E2,Sweden,A-21 Viking,"(931, 81)","(931, 82)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,False
+0x010AA108,South Korea,S-120 Type 214,"(1596, 205)","(1595, 204)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x010AD4BD,West Germany,S-347 Atilay,"(838, 88)","(837, 87)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x010B6228,Türkiye,S-347 Atilay,"(1003, 239)","(1003, 239)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x010B83FB,Türkiye,TF-2000 Ankara,"(994, 206)","(994, 206)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x010BDFED,Malaysia,PS-160 Musytari,"(1554, 332)","(1553, 331)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x010D3905,Poland,F-620 Kaszub,"(927, 112)","(926, 112)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x010E3EAC,Madagascar,FFL-BR70 Al Baynunah,"(1096, 542)","(1095, 541)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x010EB73C,Portugal,F-471 João Coutinho,"(736, 258)","(736, 259)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,False
+0x010F6902,Poland,Projekt 621 Gawron,"(914, 127)","(914, 126)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01105E35,Philippines,OV-10 Bronco Upgrade,"(0, 0)","(1572, 360)",0x8000EE87,0x00000000,18.0,18.0,True,True,True,False,True,True,False,False
+0x0112AD3C,Southern China,Type 039A Hangor,"(1530, 216)","(1529, 215)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01141D3E,Philippines,AMS 120mm Mortar,"(1572, 343)","(1572, 343)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x01155F90,West Germany,S-347 Atilay,"(857, 24)","(857, 25)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x01155F92,West Germany,S-347 Atilay,"(731, 8)","(731, 7)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01155F93,West Germany,S-347 Atilay,"(767, 27)","(768, 27)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01155F94,West Germany,S-347 Atilay,"(831, 132)","(832, 132)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0115973A,West India,SSBN Arihant ATV,"(1353, 440)","(1352, 441)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0115E70F,Brazil,SN10 Álvaro Alberto,"(675, 91)","(674, 91)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x01164C6E,Poland,F-620 Kaszub,"(916, 127)","(917, 127)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,False
+0x01182B41,Japan,SS-601 Kaigan,"(1691, 234)","(1689, 234)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0119DEF9,Türkiye,TF-2000 Ankara,"(991, 205)","(991, 205)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,True
+0x011A4455,West Germany,S-347 Atilay,"(806, 50)","(805, 49)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x011AC073,Thailand,OPV-511 Narathiwat,"(1443, 384)","(1443, 385)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x011BB065,Southern China,Type 039A Hangor,"(1600, 305)","(1601, 306)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x011D2ECD,Japan,SS-601 Kaigan,"(1646, 277)","(1646, 277)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x011E5E62,West Germany,S-347 Atilay,"(838, 24)","(839, 22)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x011E5E63,West Germany,S-347 Atilay,"(821, 103)","(821, 103)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x011E8798,Türkiye,TF-2000 Ankara,"(989, 206)","(990, 205)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x011F4D9F,West Germany,S-347 Atilay,"(754, 31)","(752, 31)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x011FADD4,South Korea,P-31 Ethine,"(1629, 210)","(1630, 210)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01215D74,Poland,AOE Large Civ Cargo,"(916, 129)","(916, 129)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x01215D75,Poland,F-620 Kaszub,"(920, 116)","(920, 116)",0x00000000,0x00000000,1.0,1.0,True,False,False,False,False,False,False,False
+0x012198EA,South Korea,P-31 Ethine,"(1622, 220)","(1623, 221)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0121A961,Philippines,OV-10 Bronco Upgrade,"(0, 0)","(1572, 360)",0x8000EE87,0x00000000,18.0,18.0,True,True,True,False,True,True,False,False
+0x0121AA2B,Türkiye,TF-2000 Ankara,"(995, 203)","(995, 204)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0121B3E8,Southern China,Type 039A Hangor,"(1515, 341)","(1516, 341)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01222074,Japan,SS-501 Soryu,"(1580, 287)","(1579, 287)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x012275B1,Türkiye,S-347 Atilay,"(1001, 248)","(1000, 249)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x01231485,Türkiye,S-347 Atilay,"(989, 205)","(988, 206)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0123F076,Japan,SS-601 Kaigan,"(1608, 280)","(1608, 281)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x012426FC,Poland,F-620 Kaszub,"(924, 105)","(922, 105)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x0124B3C1,Poland,F-620 Kaszub,"(904, 127)","(904, 126)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,False
+0x01257AE9,Southern China,DDG-055 Tientsin,"(1526, 215)","(1526, 215)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x01258928,South Korea,DD-975 Choong Moo,"(1577, 212)","(1578, 212)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x0126523C,Rajasthan,SSBN Arihant ATV,"(1212, 426)","(1212, 427)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x01268FD3,Madrid,S-80 Scorpene,"(762, 209)","(760, 211)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0128CD64,Türkiye,S-347 Atilay,"(995, 204)","(996, 204)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01299C42,Poland,F-620 Kaszub,"(921, 120)","(921, 120)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x012A2EEF,New York,SSN-593 Thresher,"(534, 227)","(535, 227)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x012BE5B1,Southern China,Type 039A Hangor,"(1580, 268)","(1580, 267)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x012C6C67,Poland,F-620 Kaszub,"(915, 121)","(915, 121)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x012D3932,Poland,F-620 Kaszub,"(918, 125)","(917, 125)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x012DB9D2,Paris,SSBN-619 Le Terrible,"(797, 73)","(797, 73)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x012DECE0,Türkiye,Anadolu,"(989, 205)","(989, 205)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x012E13E4,South Korea,S-120 Type 214,"(1631, 228)","(1631, 229)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x012F007D,Poland,F-620 Kaszub,"(914, 123)","(914, 124)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01312B59,Türkiye,ASV-AX Supply Vehicle,"(997, 203)","(997, 203)",0x00000000,0x00000000,24.0,24.0,True,True,False,False,False,False,False,False
+0x01318380,West Germany,S-347 Atilay,"(797, 54)","(798, 53)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0131838D,West Germany,S-347 Atilay,"(771, 105)","(771, 104)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x0131838F,West Germany,S-347 Atilay,"(811, 118)","(812, 120)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01320392,New South Wales,S-71 Collins,"(1744, 626)","(1744, 626)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x01333CD5,Southern China,DDG-055 Tientsin,"(1582, 254)","(1581, 253)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x0133F699,South Korea,S-120 Type 214,"(1583, 195)","(1583, 195)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x01348654,Poland,F-620 Kaszub,"(917, 128)","(916, 128)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x0134D3CC,Poland,F-620 Kaszub,"(921, 107)","(921, 108)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x01356316,South Korea,DD-975 Choong Moo,"(1560, 228)","(1560, 227)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x0135C7A4,Southern China,DDG-055 Tientsin,"(1580, 298)","(1579, 298)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0136E740,West Germany,S-347 Atilay,"(775, 57)","(774, 58)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x0136E741,West Germany,D187 Atlantic Sea,"(875, 130)","(875, 130)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x013791DD,Poland,AOE Large Civ Cargo,"(918, 129)","(918, 129)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x0137FC02,South Korea,S-120 Type 214,"(1575, 280)","(1575, 280)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x01382188,South Korea,S-120 Type 214,"(1619, 199)","(1620, 200)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x01384DC6,Brazil,SN10 Álvaro Alberto,"(665, 654)","(663, 655)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0138F70F,South Korea,S-120 Type 214,"(1602, 206)","(1602, 207)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x013ADE60,Philippines,AMS 120mm Mortar,"(1572, 342)","(1572, 342)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x013B997F,Thailand,Beech Class,"(1449, 354)","(1449, 354)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x013BD5D9,Southern China,Type 095 Tang,"(1714, 473)","(1712, 470)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x013CE60B,Sweden,J-20 Östergotland,"(929, 81)","(926, 80)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x013CE6DC,South Korea,S-120 Type 214,"(1606, 223)","(1607, 223)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x013D1214,South Korea,S-120 Type 214,"(1598, 256)","(1598, 255)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x013E0690,Taiwan,FF-1101 Cheung Kung,"(1559, 229)","(1560, 231)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x013E23C8,Southern China,Type 095 Tang,"(1592, 276)","(1594, 276)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x013EBFEB,Türkiye,TF-2000 Ankara,"(993, 204)","(993, 204)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,True
+0x013F3829,Philippines,AMS 120mm Mortar,"(1572, 343)","(1572, 343)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x01407E4D,South Africa,BBI-1 Summit,"(1119, 629)","(1117, 628)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x01414B79,Argentina,S-41 Santa Cruz,"(316, 627)","(317, 627)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x0141EF7B,Southern China,Type 095 Tang,"(1622, 298)","(1623, 298)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x014297AB,Türkiye,S-347 Atilay,"(994, 206)","(996, 206)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x014311DA,Texas,SSN-593 Thresher,"(170, 321)","(170, 321)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x0143C9BE,Türkiye,TF-2000 Ankara,"(997, 206)","(995, 206)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x0143F0E4,Philippines,AMS 120mm Mortar,"(1572, 342)","(1572, 342)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x01466D95,Argentina,S-41 Santa Cruz,"(373, 661)","(373, 662)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0146C029,Iran,DD-734 Asiatic Sea,"(1145, 275)","(1145, 275)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x0147BEE2,Philippines,AMS 120mm Mortar,"(1572, 342)","(1572, 342)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x01480E81,Türkiye,ASV-AX Supply Vehicle,"(997, 203)","(997, 203)",0x00000000,0x00000000,24.0,24.0,True,True,False,False,False,False,False,False
+0x01489683,Madrid,S-80 Scorpene,"(755, 189)","(755, 190)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0148EE7F,Southern China,DDG-055 Tientsin,"(1555, 310)","(1555, 310)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x014B544B,Paris,S-806 Zwaardvis,"(837, 122)","(837, 123)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,False
+0x014C2369,Türkiye,ASV-AX Supply Vehicle,"(998, 204)","(998, 204)",0x00000000,0x00000000,24.0,24.0,True,True,False,False,False,False,False,False
+0x014C4CBB,Naples,S-524 Primo Longobardo,"(927, 226)","(927, 226)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x014CEBD9,Japan,SS-501 Soryu,"(1625, 288)","(1624, 289)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x014DA21B,Thailand,Beech Class,"(1424, 338)","(1425, 337)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x014EF692,Southern German,D187 Atlantic Sea,"(912, 126)","(910, 125)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x01503A54,Türkiye,S-347 Atilay,"(991, 206)","(993, 204)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0150C436,Southern China,DDG-055 Tientsin,"(1572, 231)","(1571, 231)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0151B6C0,Thailand,PGG-531 Khamronsin,"(1636, 446)","(1637, 446)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,False
+0x0151C543,West Germany,D187 Atlantic Sea,"(823, 132)","(822, 132)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0151C545,West Germany,S-347 Atilay,"(810, 105)","(809, 103)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0151C547,West Germany,S-347 Atilay,"(831, 21)","(832, 22)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x01527A5F,Philippines,AMS 120mm Mortar,"(1572, 343)","(1572, 343)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x01549554,Philippines,AMS 120mm Mortar,"(1572, 343)","(1572, 343)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x0154DC42,New South Wales,S-71 Collins,"(1746, 585)","(1745, 585)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0155B72D,Madrid,S-80 Scorpene,"(754, 205)","(753, 203)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0157A65F,Southern German,D187 Atlantic Sea,"(897, 179)","(897, 180)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x0158941F,Hindustan,S-137 Agosta 90B,"(1237, 316)","(1237, 316)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x015999F7,Philippines,AMS 120mm Mortar,"(1572, 342)","(1572, 342)",0x00000000,0x00000000,18.0,18.0,False,False,False,False,False,False,False,True
+0x8000050D,Israel,Industrial Complex,"(1048, 252)","(1048, 252)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x80003ED2,Israel,Missile Production,"(1047, 259)","(1047, 259)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x80005E94,Israel,Military Complex,"(1048, 264)","(1048, 264)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x800081A6,South Africa,F-145 Valour,"(1034, 585)","(1033, 584)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x800081D6,Namibia,V-15 Marinheiro class,"(933, 571)","(933, 571)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000872E,Iran,P-221 Kaman,"(1185, 287)","(1185, 288)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x800089BF,Saudi Arabia,F-710 La Fayette,"(1142, 280)","(1142, 280)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x800089C0,Saudi Arabia,F-710 La Fayette,"(1069, 301)","(1071, 301)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x80008CC4,Türkiye,S-357 Gur Type II 209/1400,"(979, 211)","(979, 211)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x80008CCC,Türkiye,Anadolu,"(993, 206)","(993, 206)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x80008CD3,Türkiye,FFG-7 Oliver H. Perry,"(997, 204)","(997, 204)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x80008CD5,Türkiye,FFG-7 Oliver H. Perry,"(996, 204)","(996, 205)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80008CF2,Türkiye,P-348 Yildiz,"(993, 205)","(991, 204)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80008CF9,Türkiye,F-781 D'Estienne D'Orves,"(990, 204)","(990, 204)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,True
+0x80008CFB,Türkiye,F-781 D'Estienne D'Orves,"(989, 203)","(989, 203)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,True
+0x80008D00,Türkiye,PG Guided Missile,"(993, 206)","(993, 205)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80008D0C,Türkiye,PG Guided Missile,"(993, 205)","(993, 206)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x800097F3,Volgograd,SSGN-949A Oscar II,"(483, 348)","(481, 349)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x800097F5,Volgograd,SSN-671RT Victor III,"(435, 289)","(436, 290)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x800097F7,Volgograd,SSN-945A Sierra II,"(313, 286)","(315, 285)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x800097F9,Volgograd,SSN-971U Akula II,"(325, 291)","(327, 291)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x80009806,Volgograd,SSBN-667 Delta IV BDRM,"(590, 195)","(591, 195)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000A166,Central Siberia,SSBN-667 Delta IV BDRM,"(523, 71)","(524, 71)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000B6DC,Poland,F-620 Kaszub,"(914, 98)","(914, 99)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000B6E4,Poland,LSM-821 Lublin,"(917, 128)","(917, 128)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000B6E7,Poland,LSM-821 Lublin,"(917, 128)","(917, 128)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000C02A,Sweden,A-17 Södermanland,"(909, 99)","(909, 99)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000C02D,Sweden,A-19 Gotland,"(921, 104)","(919, 104)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000C033,Sweden,K-21 Göteborg,"(917, 121)","(915, 121)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000CBF7,Madrid,P-71 Serviola,"(784, 188)","(784, 188)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000CCFD,Portugal,S-120 Type 214,"(779, 248)","(781, 247)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000CE2E,Taiwan,SS-793 Hai Lung,"(1617, 312)","(1617, 310)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D231,Southern China,SS-035 Ming,"(1514, 356)","(1514, 355)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D240,Southern China,S-636 Kilo,"(1533, 338)","(1534, 339)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D24C,Southern China,SS-039 Song,"(1568, 251)","(1567, 251)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D257,Southern China,SS-041 Yuan,"(1522, 342)","(1522, 342)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000D258,Southern China,SS-041 Yuan,"(1687, 287)","(1686, 287)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D272,Southern China,SSBN-094 Jin,"(1662, 247)","(1661, 247)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x8000D278,Southern China,SSN-093 Shang,"(1605, 263)","(1605, 263)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000D287,Southern China,DDG-051C Luzhou,"(1534, 220)","(1533, 222)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D29F,Southern China,DDG-052C Luyang II,"(1493, 324)","(1494, 324)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D2C7,Southern China,FFG-054A Jiangkai II,"(1585, 247)","(1584, 248)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000D369,Southern China,Houbei Type 022,"(1527, 310)","(1526, 312)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E156,Japan,SS-590 Oyashio,"(1621, 186)","(1621, 188)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E9C8,South Korea,S-120 Type 214,"(1642, 258)","(1642, 258)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000E9C9,South Korea,S-120 Type 214,"(1624, 223)","(1623, 222)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8000E9CA,South Korea,S-120 Type 214,"(1576, 258)","(1576, 258)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000E9CB,South Korea,S-120 Type 214,"(1580, 239)","(1580, 239)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000E9CC,South Korea,S-120 Type 214,"(1603, 227)","(1604, 227)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E9D0,South Korea,K-601 Type 209/1200,"(1591, 244)","(1592, 246)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E9D8,South Korea,DD-975 Choong Moo,"(1596, 223)","(1596, 224)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x8000E9DB,South Korea,DD-975 Choong Moo,"(1609, 232)","(1611, 233)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E9DD,South Korea,DD-975 Choong Moo,"(1597, 258)","(1598, 259)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E9E8,South Korea,PCC-756 Pohang,"(1570, 241)","(1571, 241)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x8000E9EA,South Korea,PCC-756 Pohang,"(1600, 221)","(1602, 221)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E9EB,South Korea,PCC-756 Pohang,"(1594, 210)","(1594, 210)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000E9EC,South Korea,PCC-756 Pohang,"(1550, 221)","(1550, 219)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000E9F2,South Korea,PC Patrol,"(1558, 223)","(1558, 223)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000E9F6,South Korea,PC Patrol,"(1570, 255)","(1570, 255)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000EDE2,Philippines,Light Infantry,"(1572, 343)","(1572, 343)",0x00000000,0x00000000,70.0,70.0,False,False,False,False,False,False,False,True
+0x8000EE33,Philippines,PB-3500 Neuva Norte,"(1585, 371)","(1585, 371)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000EE63,Philippines,PC Patrol,"(1577, 396)","(1577, 396)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,True,False,False
+0x8000EE87,Philippines,LST-542 Chelan County,"(1570, 344)","(1571, 342)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8000EE89,Philippines,AR-617 Yakal,"(1571, 342)","(1571, 342)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000EFD0,Malaysia,T-121 Spica PTG,"(1540, 386)","(1541, 384)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000EFDF,Malaysia,PC Patrol,"(1469, 396)","(1469, 396)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000EFE0,Malaysia,PC Patrol,"(1537, 379)","(1536, 380)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000F003,Malaysia,PC Patrol,"(1556, 373)","(1556, 374)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000F04D,Malaysia,PC Patrol,"(1469, 395)","(1468, 394)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8000F077,Malaysia,PC Patrol,"(1556, 375)","(1554, 376)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8000F078,Malaysia,PC Patrol,"(1538, 388)","(1538, 388)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000F091,Malaysia,PC Patrol,"(1577, 395)","(1577, 393)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8000F130,Singapore,F-710 La Fayette,"(1476, 419)","(1477, 419)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,False
+0x8000F131,Singapore,F-710 La Fayette,"(1478, 384)","(1478, 384)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000F135,Singapore,F-710 La Fayette,"(1486, 416)","(1485, 416)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x8000F18F,Singapore,PC Patrol,"(1490, 424)","(1489, 424)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000F506,Hawaii,SSN-774 Virginia,"(13, 314)","(12, 315)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x8000F50D,Hawaii,SSN-774 Virginia,"(1722, 28)","(1724, 28)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000F76C,Argentina,D-10 Almirante Brown (MEKO 360H2),"(349, 508)","(349, 509)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8000F76F,Argentina,D-10 Almirante Brown (MEKO 360H2),"(408, 497)","(409, 497)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8000F902,Argentina,F-22-3 Cornwall,"(469, 707)","(469, 707)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8000F914,Argentina,OPV1 Protector,"(414, 606)","(413, 607)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80010196,Dominican Repub,FF-1037 Bronstein ASW,"(494, 348)","(493, 347)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8001050A,Nicaragua,PTG-751 Houxin,"(347, 357)","(349, 358)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8001050B,Nicaragua,PCS-1041 Svetlyak,"(351, 362)","(349, 363)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8001050C,Nicaragua,PCS-1041 Svetlyak,"(346, 364)","(347, 365)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x80010B0E,New York,SSN-751 San Juan,"(530, 55)","(529, 53)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80010B0F,New York,SSN-751 San Juan,"(679, 159)","(680, 159)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x80010B2E,New York,SSN-774 Virginia,"(492, 267)","(494, 265)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80011B15,Connecticut,SSN-764 Boise,"(449, 280)","(448, 282)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80011B1E,Connecticut,SSN-21 Seawolf,"(448, 247)","(448, 249)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x80012A5C,North Carolina,SSN-774 Virginia,"(513, 241)","(513, 241)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x80012BD7,South Carolina,SSN-764 Boise,"(367, 302)","(366, 301)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x800134F9,Mississippi,SSN-774 Virginia,"(535, 191)","(534, 190)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x80013AB1,Washington,DDG-71 Arleigh Burke,"(202, 145)","(201, 143)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x80013B03,Washington,SSBN-726 Ohio,"(1708, 175)","(1709, 175)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80013B08,Washington,SSBN-735 Pennsylvania,"(1698, 48)","(1697, 47)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80013B28,Washington,SSN-764 Boise,"(1478, 45)","(1479, 44)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x80013B2A,Washington,SSN-764 Boise,"(184, 34)","(185, 33)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x80014E2F,Texas,CVN-68 Nimitz,"(1842, 554)","(1843, 554)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x800154F6,Saudi Arabia,DDG-45 Daring,"(1142, 273)","(1142, 274)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x800154F7,Saudi Arabia,DDG-45 Daring,"(1167, 291)","(1167, 291)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x80015583,Türkiye,TF-100 Milgem,"(989, 205)","(991, 205)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80015584,Türkiye,TF-100 Milgem,"(1020, 195)","(1019, 194)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x8001610E,Portugal,S-120 Type 214,"(767, 196)","(766, 197)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x800162EA,South Korea,PC Patrol,"(1595, 276)","(1596, 276)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,False
+0x800162EB,South Korea,PC Patrol,"(1566, 248)","(1565, 246)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80016566,Saudi Arabia,F-710 La Fayette,"(1142, 275)","(1143, 276)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,True,False,True
+0x80016567,Saudi Arabia,F-710 La Fayette,"(1164, 292)","(1165, 292)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x8001660E,Iran,S-636 Kilo,"(1132, 268)","(1133, 267)",0x00000000,0x00000000,1.0,1.0,True,True,True,False,False,False,False,True
+0x80016610,Iran,S-636 Kilo,"(1156, 284)","(1156, 284)",0x00000000,0x00000000,1.0,1.0,True,True,False,False,False,False,False,False
+0x8005BD02,Ireland,Spy,"(817, 144)","(817, 144)",0x00000000,0x00000000,6.0,12.0,True,True,False,True,False,False,False,False
+0x800625CA,Ireland,Spy,"(817, 144)","(817, 144)",0x00000000,0x00000000,18.0,24.0,True,True,False,True,False,False,False,False
+0x80062B2B,Ireland,Spy,"(868, 105)","(868, 105)",0x00000000,0x00000000,18.0,12.0,True,True,False,True,False,False,False,False

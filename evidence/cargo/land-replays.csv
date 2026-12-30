@@ -1,0 +1,37 @@
+build,case,seat,scan,preview_visible,status_when_scanned,boarded,port_list_after,active_order_mask,unit_route,transport_route,diagnostic_count
+Stock,observed,Ireland,2034-04-07 03:32,True,reserve,True,False,0x00040008,0x8ea5c22495855d97,0xb6f12a5cc61c9e43,
+Stock,observed,Nigeria,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+EscortTrial,observed,Ireland,2034-04-07 03:32,True,reserve,True,False,0x00040008,0x8ea5c22495855d97,0xb6f12a5cc61c9e43,
+EscortTrial,observed,Nigeria,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoPlay,observed,Ireland,2034-04-07 03:32,True,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoPlay,observed,Nigeria,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoRecord,observed,Ireland,2034-04-07 03:32,True,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,1
+CargoRecord,observed,Nigeria,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,0
+Stock,active waiting,Ireland,2034-04-07 03:50,True,active,True,False,0x00000000,,,
+Stock,active waiting,Nigeria,2034-04-07 03:50,False,active,True,False,0x00000000,,,
+EscortTrial,active waiting,Ireland,2034-04-07 03:50,True,active,True,False,0x00000000,,,
+EscortTrial,active waiting,Nigeria,2034-04-07 03:50,False,active,True,False,0x00000000,,,
+CargoPlay,active waiting,Ireland,2034-04-07 03:50,True,active,True,False,0x00000000,,,
+CargoPlay,active waiting,Nigeria,2034-04-07 03:50,False,active,True,False,0x00000000,,,
+CargoRecord,active waiting,Ireland,2034-04-07 03:50,True,active,True,False,0x00000000,,,0
+CargoRecord,active waiting,Nigeria,2034-04-07 03:50,False,active,True,False,0x00000000,,,0
+Stock,active moving,Ireland,2034-04-07 03:50,True,active,False,True,0x00040000,0xed1f6873d30b98a4,,
+Stock,active moving,Nigeria,2034-04-07 03:50,False,active,False,True,0x00040000,0xed1f6873d30b98a4,,
+EscortTrial,active moving,Ireland,2034-04-07 03:50,True,active,False,True,0x00040000,0xed1f6873d30b98a4,,
+EscortTrial,active moving,Nigeria,2034-04-07 03:50,False,active,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoPlay,active moving,Ireland,2034-04-07 03:50,True,active,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoPlay,active moving,Nigeria,2034-04-07 03:50,False,active,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoRecord,active moving,Ireland,2034-04-07 03:50,True,active,False,True,0x00040000,0xed1f6873d30b98a4,,0
+CargoRecord,active moving,Nigeria,2034-04-07 03:50,False,active,False,True,0x00040000,0xed1f6873d30b98a4,,0
+EscortTrial,no preview visibility,Ireland,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+EscortTrial,no preview visibility,Nigeria,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoRecord,no preview visibility,Ireland,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,0
+CargoRecord,no preview visibility,Nigeria,2034-04-07 03:32,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,0
+EscortTrial,one before,Ireland,2034-04-07 03:48,True,reserve,True,False,0x00040008,0x8ea5c22495855d97,0xb6f12a5cc61c9e43,
+EscortTrial,one before,Nigeria,2034-04-07 03:48,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoRecord,one before,Ireland,2034-04-07 03:48,True,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,1
+CargoRecord,one before,Nigeria,2034-04-07 03:48,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,0
+EscortTrial,eight before,Ireland,2034-04-07 03:41,True,reserve,True,False,0x00040008,0x8ea5c22495855d97,0xb6f12a5cc61c9e43,
+EscortTrial,eight before,Nigeria,2034-04-07 03:41,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,
+CargoRecord,eight before,Ireland,2034-04-07 03:41,True,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,1
+CargoRecord,eight before,Nigeria,2034-04-07 03:41,False,reserve,False,True,0x00040000,0xed1f6873d30b98a4,,0

@@ -1,0 +1,4 @@
+role,start,last,minute_frames,breaks,all_cargo_writes,same_site_links,deployment_events,same_id_linked_1_to_25_min_before_deployment,unit,source_sha256
+Ireland earlier EscortTrial,2033-12-21 00:51,2034-03-01 20:28,101978,0,3411,96,11016,0,,36e4e57a0402009d83e815ea15f2ffb83a92fc3fcb176bd0019675ac3ae02fc5
+Ireland current,2034-03-18 00:51,2034-04-08 00:50,30240,0,1497,118,3070,1,0x014E594E,4e0b7862e16f6968d19b0601f1364e9e2f115af692477eb37c9b6219baf74567
+Nigeria current,2034-03-18 00:51,2034-04-08 00:50,30240,0,1496,117,3070,0,,6755c42a9e5b3afd669e319db7e5809c37fe8cd90ded360859cf1f36353a03c6

@@ -1,0 +1,57 @@
+build,case,seat,scan,commands,loaded,retired_missiles,skips,order,air_route,ship_route,kept_existing_cargo,active_ground_boarded
+Stock,observed,Ireland,2034-12-31 18:06,19,3,3,,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,0
+Stock,observed,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Escort,observed,Ireland,2034-12-31 18:06,19,3,3,,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,0
+Escort,observed,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Quiet1,observed,Ireland,2034-12-31 18:06,19,3,3,,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,0
+Quiet1,observed,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,observed,Ireland,2034-12-31 18:06,19,3,3,0,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,0
+Cargo1,observed,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Quiet2,observed,Ireland,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Quiet2,observed,Nigeria,2034-12-31 18:06,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,observed,Ireland,2034-12-31 18:06,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,observed,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,hide preview,Ireland,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,hide preview,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,hide preview,Ireland,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,hide preview,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,unarmed,Ireland,2034-12-31 18:06,19,3,0,0,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,0
+Cargo1,unarmed,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,unarmed,Ireland,2034-12-31 18:06,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,unarmed,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,empty hold,Ireland,2034-12-31 18:06,19,3,3,0,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,1
+Cargo1,empty hold,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,1
+Cargo2,empty hold,Ireland,2034-12-31 18:06,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,1
+Cargo2,empty hold,Nigeria,2034-12-31 18:06,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,1
+Cargo1,one minute early,Ireland,2034-12-31 18:27,19,3,3,0,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,0
+Cargo1,one minute early,Nigeria,2034-12-31 18:27,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,one minute early,Ireland,2034-12-31 18:27,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,one minute early,Nigeria,2034-12-31 18:27,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,24 minutes early,Ireland,2034-12-31 18:04,19,3,3,0,0x00040008,A2DCF88B118BB9F6,1C7888A2AB071498,True,0
+Cargo1,24 minutes early,Nigeria,2034-12-31 18:04,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,24 minutes early,Ireland,2034-12-31 18:04,19,0,0,3,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,24 minutes early,Nigeria,2034-12-31 18:04,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Stock,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Stock,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Escort,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Escort,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Quiet1,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Quiet1,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Cargo1,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,0,0x00000000,,,True,0
+Cargo1,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,0,0x00000000,,,True,0
+Quiet2,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Quiet2,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,,0x00000000,,,True,0
+Cargo2,deployed waiting,Ireland,2034-12-31 18:29,1,0,0,0,0x00000000,,,True,0
+Cargo2,deployed waiting,Nigeria,2034-12-31 18:29,1,0,0,0,0x00000000,,,True,0
+Stock,deployed moving,Ireland,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Stock,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Escort,deployed moving,Ireland,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Escort,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Quiet1,deployed moving,Ireland,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Quiet1,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,deployed moving,Ireland,2034-12-31 18:29,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo1,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Quiet2,deployed moving,Ireland,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Quiet2,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,deployed moving,Ireland,2034-12-31 18:29,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
+Cargo2,deployed moving,Nigeria,2034-12-31 18:29,19,0,0,0,0x00040000,C5A80046406ECA9C,,True,0
