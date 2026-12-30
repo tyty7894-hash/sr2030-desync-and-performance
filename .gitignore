@@ -1,0 +1,27 @@
+# Local diagnostics, game content and distributable packages
+*.sav
+*.SAV
+*.gtrace
+*.log
+*.log.*
+*.dmp
+*.bin
+*.exe
+*.dll
+*.gsp
+*.gdp
+*.map
+*.zip
+*.gz
+*.7z
+*.rar
+*.bak
+*.tmp
+private/
+raw/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
