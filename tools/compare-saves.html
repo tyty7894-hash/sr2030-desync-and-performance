@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>Compare Supreme Ruler 2030 saves · Large campaigns</title>
+<style>
+  * {box-sizing:border-box} body {margin:0;background:#f5f5f1;color:#252c2a;font:16px/1.55 Inter,Arial,sans-serif}
+  main {max-width:840px;margin:4rem auto;padding:0 1.2rem} h1 {line-height:1.1;font-size:clamp(1.9rem,5vw,3rem);letter-spacing:-.045em}
+  form {display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin:2rem 0}
+  label {display:grid;gap:.55rem;background:white;border:1px solid #c7ceca;padding:1rem;font-weight:650}
+  input {width:100%;font:inherit;font-size:.9rem} button {grid-column:1/-1;justify-self:start;font:inherit;font-weight:650;background:#21594e;color:white;border:0;border-radius:4px;padding:.65rem 1.15rem;cursor:pointer}
+  button:disabled {opacity:.6;cursor:wait} #status,#logStatus {font-weight:650} table {width:100%;border-collapse:collapse;background:white}
+  #warning:not(:empty) {padding:.85rem;background:#fff0cc;border-left:4px solid #865a05} h2 {margin-top:2.5rem;line-height:1.25}
+  #logStatus {white-space:pre-line} input {min-width:0} label {min-width:0}
+  th,td {padding:.5rem .7rem;border:1px solid #ccd2ce;text-align:left;overflow-wrap:anywhere} th {font-size:.9rem} .scroll {overflow:auto}
+</style>
+<main>
+<h1>Compare Supreme Ruler 2030 saves</h1>
+<p>Choose a fresh save from each player at the same pause. Put the files in separate folders if they have the same name. A reload can reuse the same filename and minute.</p>
+<p>For Windows build 12.1.1376, including Cargo 2 and Speed 4 Trial. Large campaigns are supported. All checks run on this computer. This page reads files without changing them.</p>
+<form id="form">
+  <label>Host save<input type="file" id="host" accept=".sav,.SAV" required></label>
+  <label>Guest’s save<input type="file" id="guest" accept=".sav,.SAV" required></label>
+  <button type="submit" id="compare">Compare saves</button>
+</form>
+<p id="warning" role="alert"></p><p id="status" role="status"></p><div id="result" class="scroll"></div>
+<h2>Check the host log</h2>
+<p>This works independently of the saves. Choose the host’s LOG file from the Savegame folder to find the first reported failure and the preceding daily checks. Copy it before restarting the game.</p>
+<label>Session log<input type="file" id="log" accept=".log,.txt"></label>
+<p id="logStatus" role="status"></p>
+</main>
+<script>
+"use strict";
+
+// The unit and region streams use separate raw LZO1X blocks.
+function readStream(input,capacity,initial) {
+  let output = new Uint8Array(Math.min(capacity,initial));
+  let source = 0, target = 0, state = 0;
+  function reserve(length) {
+    const needed = target + length;
+    if (needed <= output.length) return;
+    if (needed > capacity) throw Error("A decoded save section exceeds this checker's safety limit of " + (capacity/1048576) + " MiB. Check that you selected a complete save.");
+    const replacement = new Uint8Array(Math.min(capacity,Math.max(needed,Math.ceil(output.length*1.5))));
+    replacement.set(output.subarray(0,target));
+    output = replacement;
+  }
+  function byte() {
+    if (source >= input.length) throw Error("The compressed stream ended early.");
+    return input[source++];
+  }
+  function runLength(value, base) {
+    if (value) return value;
+    let length = base;
+    let extra = byte();
+    while (extra === 0) { length += 255; extra = byte(); }
+    return length + extra;
+  }
+  function literals(length) {
+    if (source + length > input.length) throw Error("Invalid literal run in a save stream.");
+    reserve(length);
+    output.set(input.subarray(source, source + length), target);
+    source += length;
+    target += length;
+  }
+  if (input[0] > 17) {
+    const count = byte() - 17;
+    literals(count);
+    state = Math.min(count, 4);
+  }
+  while (source < input.length) {
+    const tag = byte();
+    let length, distance, trailing;
+    if (tag < 16 && state === 0) {
+      literals(runLength(tag, 15) + 3);
+      state = 4;
+      continue;
+    }
+    if (tag < 16) {
+      distance = 1 + (tag >> 2) + (byte() << 2) + (state === 4 ? 2048 : 0);
+      length = state === 4 ? 3 : 2;
+      trailing = tag & 3;
+    } else if (tag >= 64) {
+      distance = 1 + ((tag >> 2) & 7) + (byte() << 3);
+      length = (tag >> 5) + 1;
+      trailing = tag & 3;
+    } else {
+      const short = tag < 32;
+      length = runLength(tag & (short ? 7 : 31), short ? 7 : 31) + 2;
+      const packed = byte() | (byte() << 8);
+      distance = packed >> 2;
+      trailing = packed & 3;
+      if (short) {
+        distance += (tag & 8) << 11;
+        if (distance === 0) {
+          if (tag !== 17 || packed !== 0 || source !== input.length) throw Error("Unexpected end marker in a save stream.");
+          return new DataView(output.buffer, 0, target);
+        }
+        distance += 16384;
+      } else { distance++; }
+    }
+    if (distance > target) throw Error("Invalid back reference in a save stream.");
+    reserve(length);
+    if (distance === 1) output.fill(output[target - 1], target, target + length);
+    else for (let i = 0; i < length; i++) output[target+i] = output[target+i-distance];
+    target += length;
+    literals(trailing);
+    state = trailing;
+  }
+  throw Error("Missing end marker in a save stream.");
+}
+
+// The sixth checked region range is contained in the third. Compare the union once.
+const ranges = [[0x1c,0xd4],[0xa618,0x11c],[0x14af0,0x2b4],[0x14da4,0xfdc],[0x15d80,0x4630]];
+function readRegions(input,count) {
+  const data = readStream(input,64*1048576,44*1048576), regions = [];
+  const slots = [[0x1a3b0,0x1a870],[0x1aa20,0x1aa40],[0xf8,0x118],[0xa5f8,0xa618]];
+  let start = 2800;
+  for (let i=0; i<count; i++) {
+    if (start+0x1bdd8>data.byteLength || data.getUint32(start+4,true)!==i) throw Error("Unexpected region layout. Select a complete build 1376 save.");
+    const blocks = ranges.map(([o,len])=>new Uint32Array(data.buffer,start+o,len/4).slice());
+    regions.push({blocks,land:data.getUint32(start+0x50,true),cash:data.getFloat64(start+0x14b88,true),seat:data.getUint32(start,true)});
+    let extras = 0;
+    for (const [lo,hi] of slots) for (let p=lo;p<hi;p+=8) {
+      if (data.getUint32(start+p,true) || data.getUint32(start+p+4,true)) extras++;
+    }
+    start += 0x1bdd8+extras*128;
+  }
+  if (start>data.byteLength) throw Error("Incomplete region data.");
+  return regions;
+}
+function savedTime(h) {
+  const y=h.getUint16(32,true), m=h.getUint8(34), d=h.getUint8(35), hr=h.getUint8(36), min=h.getUint8(37);
+  if (y<2000 || y>9999 || m<1 || m>12 || d<1 || d>31 || hr>23 || min>59) return null;
+  return Date.UTC(y,m-1,d,hr,min);
+}
+function timeText(t) { return t===null ? "Unavailable" : new Date(t).toISOString().slice(0,16).replace("T"," "); }
+function readSnapshot(buffer) {
+  const h = new DataView(buffer);
+  if (h.byteLength < 0x960) throw Error("The selected file is too short to be a supported save.");
+  const word = offset => h.getUint32(offset, true);
+  if (word(96) !== 12 || word(100) !== 1 || word(104) !== 1376) throw Error("This checker requires a save written by build 12.1.1376.");
+  const first = word(80) + word(1076) + word(1080), size = word(1084);
+  if (!size || first + size > h.byteLength) throw Error("The unit stream is incomplete. Select a finished save.");
+  const regions = readRegions(new Uint8Array(buffer,first-word(1080),word(1080)),word(2224)+1);
+  const units = readStream(new Uint8Array(buffer, first, size),192*1048576,Math.max(8*1048576,word(1152)*832));
+  const records = new Map(), addressBook = new Map();
+  let spies = 0, spyStrength = 0, invalidOrders = 0, offset = 0, unresolved = 0;
+  const count = word(1152);
+  if (count > Math.floor(units.byteLength / 0x260)) throw Error("Invalid unit record count.");
+  for (let i = 0; i < count; i++) {
+    if (offset + 0x260 > units.byteLength) throw Error("A saved unit record is incomplete.");
+    const design = units.getUint16(offset+0x1c, true);
+    const flags = units.getUint32(offset+0xf4, true);
+    // Serialized addresses only identify records in the same save. Compare the resolved unit IDs.
+    const self = units.getBigUint64(offset+0x218,true);
+    // Design zero represents a region's placeholder record, not a transport unit.
+    if (self) addressBook.set(self,addressBook.has(self) ? undefined :
+      (design ? units.getUint32(offset+0x18,true) : "region "+units.getUint16(offset+0x1e,true)));
+    if (design && !(flags & 0x40008000) && units.getFloat32(offset+0x90, true) !== 0) {
+      const id = units.getUint32(offset+0x18, true);
+      if (records.has(id)) throw Error("Duplicate eligible unit ID " + hex(id) + " in one save.");
+      const identity = units.getUint32(offset+0x1c, true); // design and owner
+      const order = units.getUint8(offset+0x1b4);
+      const strength = units.getFloat32(offset+0x94, true);
+      const wrong=design!==349 && !(flags&32) && order>=61 && order<=66;
+      records.set(id, {identity, order, strength, offset, index:records.size,wrong});
+      if (design === 349) { spies++; spyStrength += strength; }
+      else if (wrong) invalidOrders++;
+    }
+    const extra = units.getUint32(offset+0x180, true) || units.getUint32(offset+0x184, true);
+    offset += 0x260 + (extra ? 128 : 0);
+  }
+  if (offset > units.byteLength) throw Error("A saved unit extension is incomplete.");
+  const notices = offset + word(0x484)*80 + word(0x488)*88;
+  if (notices + 4096 + word(0x4bc)*160 > units.byteLength) throw Error("The order or notification area is incomplete.");
+  let messages=0;
+  for (let p=notices;p<notices+4096;p+=4) messages+=units.getUint32(p,true);
+  if (messages!==word(0x4bc)) throw Error("Unexpected order or notification layout. Check the game build and save.");
+  for (const u of records.values()) {
+    const ptr=units.getBigUint64(u.offset+0x138,true);
+    u.parent=ptr ? addressBook.get(ptr) : null;
+    if (u.parent===undefined) unresolved++;
+  }
+  const savedUnits = new DataView(units.buffer.slice(0, offset));
+  return {regions,unresolved,count,decoded:units.byteLength,saved:savedTime(h),seed:word(588), minute:word(0x924), counter:word(0x95c), randomA:word(0x950),
+    randomB:word(0x954), records, savedUnits, spies, spyStrength, invalidOrders};
+}
+function hex(n) { return "0x" + n.toString(16).toUpperCase().padStart(8, "0"); }
+function compareSnapshots(a,b) {
+  if (a.seed !== b.seed || a.minute !== b.minute) return {status:"These saves have different campaign seeds or simulation minutes. Select a pair from the same paused minute."};
+  let shared = 0, reassignments = 0, changedSpyGroups = 0, changedPayloads = 0, positions=0;
+  const countries=new Set();
+  const warnings = [];
+  if (a.saved!==null && b.saved!==null && Math.abs(a.saved-b.saved)>=300000)
+    warnings.push("The saved PC times differ by at least five minutes. These files may be from different runs. Check the capture folders, clocks and time zones.");
+  const reset = s=>s.randomA===s.seed && s.randomB===1;
+  if (reset(a)!==reset(b)) warnings.push("Only one save has the seed and 1 as its random state. Check for a mix of pre-reload and post-reload saves.");
+  if (a.unresolved || b.unresolved) warnings.push("Some transport references could not be resolved. Those links are excluded.");
+  let first = null, changedOrders = 0, changedParents = 0, example = "", moved = 0;
+  let academyCount=0, academyExample="", wrongMatches=0, aiMatches=0;
+  for (const [id, unit] of a.records) {
+    const peer = b.records.get(id);
+    if (!peer) continue;
+    shared++;
+    if (unit.index!==peer.index) moved++;
+    if (unit.identity !== peer.identity) {
+      reassignments++;
+      if (unit.order===peer.order && ((unit.wrong && (peer.identity&65535)===349) || (peer.wrong && (unit.identity&65535)===349))) {
+        wrongMatches++;
+        const spy = unit.wrong ? peer : unit;
+        const source = unit.wrong ? b : a;
+        if (source.regions[spy.identity>>>16]?.seat===3) aiMatches++;
+      }
+      if (first === null || id < first) first = id;
+    } else {
+      if ((unit.identity&65535)===21101) {
+        const left=a.savedUnits.getUint16(unit.offset+0xd8,true), right=b.savedUnits.getUint16(peer.offset+0xd8,true);
+        if (left!==right) {
+          academyCount++;
+          if (!academyExample) academyExample=" Academy "+hex(id)+" in region "+(unit.identity>>>16)+" has "+left+" on the host and "+right+" on the guest’s PC.";
+        }
+      }
+      if (a.savedUnits.getUint32(unit.offset+0x48)!==b.savedUnits.getUint32(peer.offset+0x48)) positions++;
+      if (unit.order!==peer.order) changedOrders++;
+      if (unit.parent!==undefined && peer.parent!==undefined && unit.parent!==peer.parent) {
+        changedParents++;
+        const carrier = p=>p===null ? "no carrier" : typeof p==="string" ? "a link to "+p : "carrier "+hex(p);
+        if (!example) example = " Unit "+hex(id)+" has "+carrier(unit.parent)+" on the host and "+carrier(peer.parent)+" on the guest’s PC.";
+      }
+      if ((unit.identity & 65535) === 349 && (unit.order !== peer.order || unit.strength !== peer.strength)) changedSpyGroups++;
+      for (let field = 0x48; field < 0xf0; field += 4) {
+        if (a.savedUnits.getUint32(unit.offset + field) !== b.savedUnits.getUint32(peer.offset + field)) {
+          changedPayloads++;
+          countries.add(unit.identity>>>16);
+          break;
+        }
+      }
+    }
+  }
+  let regional = Math.abs(a.regions.length-b.regions.length), cash = 0, land = 0;
+  for (let i=0;i<Math.min(a.regions.length,b.regions.length);i++) {
+    const x=a.regions[i], y=b.regions[i];
+    if (x.cash!==y.cash) cash++;
+    if (x.land!==y.land) land++;
+    if (x.blocks.some((block,j)=>block.some((v,k)=>v!==y.blocks[j][k]))) regional++;
+  }
+  const different = a.count!==b.count || moved || regional || changedParents || changedOrders || reassignments || changedSpyGroups || changedPayloads || a.records.size !== shared || b.records.size !== shared ||
+    a.counter !== b.counter || a.randomA !== b.randomA || a.randomB !== b.randomB || a.invalidOrders !== b.invalidOrders;
+  let status = different ? "The checked simulation state differs." : "The checked simulation fields agree. Other game state can still differ.";
+  if (a.invalidOrders || b.invalidOrders) status += " A non-spy has a spy-only order.";
+  return {status,warning:warnings.join(" "),regional,cash,land,changedParents,changedOrders,example,moved,shared,reassignments,changedSpyGroups,changedPayloads,positions,countries:countries.size,first,academyCount,academyExample,wrongMatches,aiMatches};
+}
+function show(a,b,report) {
+  const result = document.getElementById("result");
+  document.getElementById("status").textContent = report.status;
+  document.getElementById("warning").textContent = report.warning || "";
+  const rows = [
+    ["Saved time on each PC",timeText(a.saved),timeText(b.saved)],
+    ["Simulation minute",a.minute,b.minute],["Campaign seed",a.seed,b.seed],
+    ["All saved unit records",a.count,b.count],
+    ["Unit ID counter",a.counter,b.counter],["Random state",hex(a.randomA)+" / "+hex(a.randomB),hex(b.randomA)+" / "+hex(b.randomB)],
+    ["Eligible units",a.records.size,b.records.size],["Region records",a.regions.length,b.regions.length],["Spy groups",a.spies,b.spies],["Total nominal spy strength",a.spyStrength,b.spyStrength],
+    ["Non-spies holding a spy-only order",a.invalidOrders,b.invalidOrders]
+  ];
+  if (report.shared !== undefined) rows.push(["Eligible IDs unique to this side",a.records.size-report.shared,b.records.size-report.shared]);
+  const table = document.createElement("table");
+  for (const [index,row] of [["Measure","Host","Guest"],...rows].entries()) {
+    const tr = table.insertRow();
+    for (const content of row) {
+      const cell = document.createElement(index === 0 ? "th" : "td");
+      cell.textContent = String(content); tr.append(cell);
+    }
+  }
+  result.append(table);
+  if (report.shared !== undefined) {
+    const detail = document.createElement("p");
+    detail.textContent = report.reassignments + (report.reassignments === 1 ? " shared ID has" : " shared IDs have") + " a different design or owner" +
+      (report.first === null ? "" : " (lowest ID " + hex(report.first) + ")") + ". " +
+      report.changedPayloads + (report.changedPayloads === 1 ? " unit with matching identity differs" : " units with matching identity differ") +
+      " within the 168 bytes used by the game’s unit check. " + report.changedSpyGroups +
+      (report.changedSpyGroups === 1 ? " spy group with matching identity differs" : " spy groups with matching identity differ") + " in nominal strength or active order.";
+    result.append(detail);
+    if (report.changedPayloads) {
+      const impact = document.createElement("p");
+      impact.textContent = "The differences in those 168 bytes span " + report.countries + (report.countries===1?" owner.":" owners.") +
+        " Map positions differ for " + report.positions + (report.positions===1?" unit.":" units.") +
+        " The two saves show the result at the pause. Use the recordings to find the first event.";
+      result.append(impact);
+    }
+    const more=document.createElement("p");
+    more.textContent="Units with matching identities differ in "+report.changedOrders+" active "+(report.changedOrders===1?"order":"orders")+" and "+report.changedParents+" transport or region "+(report.changedParents===1?"link.":"links.")+report.example+
+      " Among all shared IDs, "+report.moved+" have different list positions. A single insertion can shift many positions.";
+    const regionInfo=document.createElement("p");
+    regionInfo.textContent="Across six checked ranges, "+report.regional+" region records differ or are missing. Among shared regions, "+report.cash+" treasury balances and "+report.land+" land counts differ. The checker compares the underlying bytes, so it can catch differences missed by a short checksum.";
+    result.append(more,regionInfo);
+    if (report.academyCount || report.wrongMatches) {
+      const spyInfo=document.createElement("p");
+      const academies=report.academyCount ? "Intelligence Academy agent counts differ at "+report.academyCount+" shared "+(report.academyCount===1?"facility.":"facilities.")+report.academyExample+" " : "";
+      const matches=report.wrongMatches ? "A spy on one PC and a non-spy on the other share the same ID and spy order in "+report.wrongMatches+" cases. AI regions own "+report.aiMatches+" of those spies." : "";
+      spyInfo.textContent=academies+matches;
+      result.append(spyInfo);
+    }
+  }
+}
+function clearReport() {
+  for (const id of ["result","warning","status"]) document.getElementById(id).replaceChildren();
+}
+document.getElementById("form").addEventListener("change",clearReport);
+document.getElementById("form").addEventListener("submit", async event => {
+  event.preventDefault();
+  const button = document.getElementById("compare"), status = document.getElementById("status");
+  clearReport();
+  button.disabled = true;
+  const inputs=["host","guest"].map(id=>document.getElementById(id));
+  for (const input of inputs) input.disabled=true;
+  try {
+    const snapshots = [];
+    let firstFile=null, identical=false;
+    const selections = ["host","guest"].map(id => document.getElementById(id).files[0]);
+    for (const [index,file] of selections.entries()) {
+      status.textContent = "Reading " + (index ? "guest’s" : "host") + " save…";
+      if (file.size>256*1048576) throw Error("Choose a save smaller than 256 MiB.");
+      const data=await file.arrayBuffer();
+      if (!index) firstFile=new Uint8Array(data);
+      else {
+        const second=new Uint8Array(data);
+        identical=firstFile.byteLength===second.byteLength;
+        for (let p=0;identical && p<second.length;p++) identical=firstFile[p]===second[p];
+        firstFile=null;
+      }
+      snapshots.push(readSnapshot(data));
+    }
+    const report=compareSnapshots(...snapshots);
+    if (identical) report.warning="Both selected files are byte-for-byte identical. To check a reload, save independently on both PCs at the same pause.";
+    show(...snapshots,report);
+  } catch (error) { status.textContent = error.message; }
+  finally { button.disabled = false; for (const input of inputs) input.disabled=false; }
+});
+// Only pair passes for the same turn and peer. A client log often lacks host comparisons.
+function analyzeLog(text) {
+  let turn=null, first=null, current=new Map(), history=new Map();
+  const lines=text.split(/\r?\n/);
+  for (let i=0;i<lines.length;i++) {
+    const line=lines[i];
+    if (/^SRLOG: Log On\./.test(line)) {
+      if (first) break;
+      turn=null; current.clear(); history.clear();
+    }
+    const day=/^SRLOG: End of Turn (\d+)/.exec(line);
+    if (day) {
+      if (first) break;
+      turn=Number(day[1]); current.clear();
+    }
+    const pass=/^SRLOG: MP Sync Check Passed - From Player (\d+), Type ([23])\b/.exec(line);
+    if (pass && !first && turn!==null) {
+      const peer=pass[1], mask=(current.get(peer)||0) | (pass[2]==="2" ? 1 : 2);
+      current.set(peer,mask);
+      if (mask===3) {
+        const last=history.get(peer);
+        if (!last || last.end!==turn) history.set(peer,{start:last && last.end===turn-1 ? last.start : turn,end:turn});
+      }
+    }
+    if (!line.startsWith("SRLOG: Sync Error")) continue;
+    const who=/From Player (\d+), Type (\d+)/.exec(line);
+    const peer=who ? who[1] : null;
+    if (!first) first={turn,peer,line:i+1,previous:history.get(peer),regions:new Set(),units:new Set()};
+    if (peer!==first.peer) continue;
+    const count=/Type 2, ourentries: (\d+), theirentries: (\d+)/.exec(line);
+    if (count) first.counts=[count[1],count[2]];
+    const region=/playnum (\d+) section \d+/.exec(line);
+    if (region) first.regions.add(region[1]);
+    const entry=/Type 2, Entry # (\d+)/.exec(line);
+    if (entry) first.units.add(entry[1]);
+  }
+  const summary=(peer,h)=>"Player "+peer+" passed both daily checks "+(h.start===h.end ? "on turn "+h.end : "on turns "+h.start+" through "+h.end)+".";
+  if (!first) return history.size ? "No sync error found in this log. Last complete checks by player\n"+Array.from(history,([peer,h])=>summary(peer,h)).join("\n") :
+    "No paired daily checks or sync errors found. Check the host log and the -mpsynccheck launch option. This file cannot establish agreement.";
+  const out=["First reported sync error"+(first.turn===null ? "" : " on turn "+first.turn)+" at log line "+first.line+"."];
+  if (first.previous && first.previous.end<first.turn) out.push(summary(first.peer,first.previous));
+  else out.push("No preceding pair of passing checks found for this player in this session.");
+  if (first.counts) out.push("Eligible units on this PC and player "+first.peer+"’s PC were "+first.counts.join(" and ")+", respectively. A count gap does not identify the missing unit.");
+  if (first.units.size) out.push("The check flagged "+first.units.size+" individual unit entries for this player that turn.");
+  if (first.regions.size) out.push("The check flagged "+first.regions.size+" distinct region records for this player that turn.");
+  out.push("Keep the last passing save, the first failing pair, both logs and both players’ rotating autosaves before reopening the game.");
+  return out.join("\n");
+}
+document.getElementById("log").addEventListener("change",async event=>{
+  const input=event.target, file=input.files[0], out=document.getElementById("logStatus");
+  out.textContent="";
+  if (!file) return;
+  input.disabled=true;
+  try {
+    if (file.size>128*1024*1024) throw Error("Choose a session log smaller than 128 MB.");
+    out.textContent=analyzeLog(await file.text());
+  } catch (error) {out.textContent=error.message;}
+  finally { input.disabled=false; }
+});
+</script>
+</html>
