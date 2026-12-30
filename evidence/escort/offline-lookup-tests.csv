@@ -1,0 +1,241 @@
+mode,target,prior_lookup_of_target,sender_preview,cached_reference_in_order,role,active_link,guard_retained_flag,route
+Stock,valid,False,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,False,False,False,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,valid,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,False,False,True,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,valid,False,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,False,True,False,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,valid,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,False,True,True,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,False,False,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,False,True,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,True,False,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,valid,True,True,True,Nigeria,True,True,54BFCD04BF8CFDF6
+Stock,retired,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,retired,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,retired,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,retired,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,retired,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,retired,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,retired,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,retired,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,retired,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,retired,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,retired,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,retired,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,retired,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,retired,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,retired,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,retired,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,unlinked,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,unlinked,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,True,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,unlinked,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,unlinked,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,True,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,unlinked,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,unlinked,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,unlinked,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,different id in slot,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,different id in slot,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,different id in slot,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,different id in slot,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+Stock,different id in slot,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+Stock,absent,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,False,False,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,False,True,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,True,False,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,False,True,True,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,False,False,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,False,True,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,True,False,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,valid,True,True,True,Nigeria,True,True,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,retired,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,retired,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,unlinked,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+ObserveOnly,different id in slot,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+ObserveOnly,absent,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,valid,False,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,False,False,False,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,False,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,False,False,True,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,False,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,False,True,False,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,False,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,False,True,True,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,False,False,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,False,False,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,False,True,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,False,True,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,True,False,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,True,False,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,True,True,Ireland,True,True,54BFCD04BF8CFDF6
+EscortTrial,valid,True,True,True,Nigeria,True,True,54BFCD04BF8CFDF6
+EscortTrial,retired,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,False,False,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,False,True,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,False,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,True,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,retired,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,False,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,True,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,False,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,True,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,unlinked,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,False,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,True,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,False,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,False,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,False,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,True,True,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,different id in slot,True,True,True,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,False,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,False,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,False,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,True,False,Ireland,False,False,54BFCD04BF8CFDF6
+EscortTrial,absent,True,True,False,Nigeria,False,False,54BFCD04BF8CFDF6

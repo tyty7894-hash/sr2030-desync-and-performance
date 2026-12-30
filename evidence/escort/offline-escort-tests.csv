@@ -1,0 +1,31 @@
+version,target,role,target_link_after_order,initial_route,after_guard
+Stock,live,host,1,54BFCD04BF8CFDF6,0x00080000
+Stock,live,guest,1,54BFCD04BF8CFDF6,0x00080000
+Stock,retired,host,1,54BFCD04BF8CFDF6,0x00080000
+Stock,retired,guest,0,54BFCD04BF8CFDF6,0x00000000
+Stock,unlisted,host,1,54BFCD04BF8CFDF6,0x00080000
+Stock,unlisted,guest,0,54BFCD04BF8CFDF6,0x00000000
+Stock,slot reused,host,1,54BFCD04BF8CFDF6,0x00080000
+Stock,slot reused,guest,0,54BFCD04BF8CFDF6,0x00000000
+Stock,no reference,host,0,54BFCD04BF8CFDF6,0x00000000
+Stock,no reference,guest,0,54BFCD04BF8CFDF6,0x00000000
+ObserveOnly,live,host,1,54BFCD04BF8CFDF6,0x00080000
+ObserveOnly,live,guest,1,54BFCD04BF8CFDF6,0x00080000
+ObserveOnly,retired,host,1,54BFCD04BF8CFDF6,0x00080000
+ObserveOnly,retired,guest,0,54BFCD04BF8CFDF6,0x00000000
+ObserveOnly,unlisted,host,1,54BFCD04BF8CFDF6,0x00080000
+ObserveOnly,unlisted,guest,0,54BFCD04BF8CFDF6,0x00000000
+ObserveOnly,slot reused,host,1,54BFCD04BF8CFDF6,0x00080000
+ObserveOnly,slot reused,guest,0,54BFCD04BF8CFDF6,0x00000000
+ObserveOnly,no reference,host,0,54BFCD04BF8CFDF6,0x00000000
+ObserveOnly,no reference,guest,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,live,host,1,54BFCD04BF8CFDF6,0x00080000
+EscortTrial,live,guest,1,54BFCD04BF8CFDF6,0x00080000
+EscortTrial,retired,host,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,retired,guest,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,unlisted,host,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,unlisted,guest,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,slot reused,host,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,slot reused,guest,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,no reference,host,0,54BFCD04BF8CFDF6,0x00000000
+EscortTrial,no reference,guest,0,54BFCD04BF8CFDF6,0x00000000
