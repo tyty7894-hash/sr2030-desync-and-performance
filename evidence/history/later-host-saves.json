@@ -1,0 +1,50 @@
+[
+  {
+    "sha256": "79584b2e0e3b4db34720f6db2a504f75161587037c02af3d732f934bd04cf94c",
+    "minute": 3074818,
+    "time": "2035-11-06 06:58",
+    "unit_records": 140763,
+    "eligible": 109356,
+    "spy_groups": 2669,
+    "nominal_agents": 3900,
+    "nonspy_spy_orders": 0,
+    "unresolved_parent": 0,
+    "counter": 453722
+  },
+  {
+    "sha256": "6b7e0cb6d7d78832120a021f8c61b4771b79079fc777504be7891efd56168012",
+    "minute": 3312707,
+    "time": "2036-04-19 11:47",
+    "unit_records": 148631,
+    "eligible": 114416,
+    "spy_groups": 2823,
+    "nominal_agents": 3898,
+    "nonspy_spy_orders": 0,
+    "unresolved_parent": 0,
+    "counter": 485500
+  },
+  {
+    "sha256": "22f592c03dc0a4a737286279c49af53e061fb31f4b38d92167d919276c0a228a",
+    "minute": 3312732,
+    "time": "2036-04-19 12:12",
+    "unit_records": 148637,
+    "eligible": 114416,
+    "spy_groups": 2823,
+    "nominal_agents": 3898,
+    "nonspy_spy_orders": 0,
+    "unresolved_parent": 0,
+    "counter": 485500
+  },
+  {
+    "sha256": "a88003759bd2cfe0bd448253aa5afd292e3ec850b59395ec9e14478e84961c02",
+    "minute": 3312738,
+    "time": "2036-04-19 12:18",
+    "unit_records": 148638,
+    "eligible": 114416,
+    "spy_groups": 2823,
+    "nominal_agents": 3898,
+    "nonspy_spy_orders": 0,
+    "unresolved_parent": 0,
+    "counter": 485500
+  }
+]

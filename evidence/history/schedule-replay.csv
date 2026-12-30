@@ -1,0 +1,7 @@
+build,trial,spy1,remainder1,spy2,remainder2,capture_id,final_generator,counter
+Stock,constructed original order,8002D141,0,80026197,602795,8002D141,F5FF306BB0345486,331568
+Stock,constructed reversed order,80026197,130691,8002D141,485955,none,F5FF306BB0345486,331568
+Compact,constructed original order,8002D141,0,80026197,602795,8002D141,F5FF306BB0345486,331568
+Compact,constructed reversed order,80026197,130691,8002D141,485955,none,F5FF306BB0345486,331568
+Detailed,constructed original order,8002D141,0,80026197,602795,8002D141,F5FF306BB0345486,331568
+Detailed,constructed reversed order,80026197,130691,8002D141,485955,none,F5FF306BB0345486,331568

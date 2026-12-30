@@ -1,0 +1,110 @@
+[
+  {
+    "incident": "Escort",
+    "host": {
+      "sha256": "02f538619b595fd13012c6bd5e38cd2b9842a2b33bdcaf2321f65db33d853855",
+      "minute": 2086611,
+      "time": "2033-12-20 00:51",
+      "unit_records": 108880,
+      "eligible": 86551,
+      "spy_groups": 2809,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 337796
+    },
+    "guest": {
+      "sha256": "a04ff011b51540512b79364a275eaadaae4c5b5ad992e47e63a17749e112ccc9",
+      "minute": 2086611,
+      "time": "2033-12-20 00:51",
+      "unit_records": 108879,
+      "eligible": 86550,
+      "spy_groups": 2808,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 337796
+    },
+    "shared": 86549,
+    "reassignments": 0,
+    "changedPayloads": 2388,
+    "positions": 366,
+    "changedParents": 0,
+    "regional": 272,
+    "land": 0,
+    "cash": 221,
+    "countries": 50
+  },
+  {
+    "incident": "Land",
+    "host": {
+      "sha256": "ebee150f0b9205c73a2432fc1e834be396054539b73cc28447f901b1bd53615a",
+      "minute": 2243571,
+      "time": "2034-04-08 00:51",
+      "unit_records": 112958,
+      "eligible": 89379,
+      "spy_groups": 2811,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 357664
+    },
+    "guest": {
+      "sha256": "4c29df4492990c874ab2a3408fbaa8910a9dd91e705848edb50b592ab42f6625",
+      "minute": 2243571,
+      "time": "2034-04-08 00:51",
+      "unit_records": 112965,
+      "eligible": 89379,
+      "spy_groups": 2811,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 357664
+    },
+    "shared": 89379,
+    "reassignments": 0,
+    "changedPayloads": 14,
+    "positions": 9,
+    "changedParents": 0,
+    "regional": 3,
+    "land": 0,
+    "cash": 2,
+    "countries": 1
+  },
+  {
+    "incident": "Aircraft",
+    "host": {
+      "sha256": "ad2585eadde95052dbd730d0e4daee5f9b89cda929efc46b39f02ddcad03087b",
+      "minute": 2629491,
+      "time": "2035-01-01 00:51",
+      "unit_records": 125006,
+      "eligible": 97968,
+      "spy_groups": 2622,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 405253
+    },
+    "guest": {
+      "sha256": "19eb20f64c193849f914b38948439eb2ac96445cff317f520be93ee39da2841f",
+      "minute": 2629491,
+      "time": "2035-01-01 00:51",
+      "unit_records": 125008,
+      "eligible": 97967,
+      "spy_groups": 2621,
+      "nominal_agents": 3900,
+      "nonspy_spy_orders": 0,
+      "unresolved_parent": 0,
+      "counter": 405253
+    },
+    "shared": 97966,
+    "reassignments": 0,
+    "changedPayloads": 242,
+    "positions": 172,
+    "changedParents": 3,
+    "regional": 263,
+    "land": 0,
+    "cash": 171,
+    "countries": 42
+  }
+]

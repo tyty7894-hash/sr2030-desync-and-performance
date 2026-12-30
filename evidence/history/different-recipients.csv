@@ -1,0 +1,7 @@
+time,serial,command,issuer,subject,kind,host_selected,host_owner,host_design,friend_selected,friend_owner,friend_design
+2033-11-16 07:44,0x0147A909,0x164,North Caucasus,0x80050EF1,full,0x80050EF1,North Caucasus,680,0x80050EF1,Ontario,349
+2033-11-16 07:44,0x0147A90A,0x161,North Caucasus,0x80050EF1,short,0x80050EF1,North Caucasus,680,0x80050EF1,Ontario,349
+2033-11-16 07:44,0x0147A90D,0x164,North Caucasus,0x80050EF1,full,0x80050EF1,North Caucasus,680,0x80050EF1,Ontario,349
+2033-11-16 07:44,0x0147A90E,0x161,North Caucasus,0x80050EF1,short,0x80050EF1,North Caucasus,680,0x80050EF1,Ontario,349
+2033-11-16 08:48,0x0147AA61,0x164,Bulgaria,0x80050EFC,full,0x80050EFC,Bulgaria,349,0x80050EFC,North Caucasus,680
+2033-11-16 08:48,0x0147AA62,0x161,Bulgaria,0x80050EFC,short,0x80050EFC,Bulgaria,349,0x80050EFC,North Caucasus,680

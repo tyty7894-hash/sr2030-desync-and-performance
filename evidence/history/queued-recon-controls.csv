@@ -1,0 +1,3 @@
+pair,id,owner,queued_full_sequence,queued_short_sequence,saved_minute,due,active_minute_both,stored_target,replay_target,observed_target_both,order,strength_before,assigned,remainder,remaining_new_group_ids
+641 to 642,0x8002D810,330,0x011D8411,0x011D8412,923313,923314,923314,0x011F057C,0x011F057C,0x011F057C,61,19.0,1.0,18.0,0x8002D8E8 0x8002D947
+641 to 642,0x8002D770,80,0x011D8493,0x011D8494,923313,923331,923331,0x0182039D,0x0182039D,0x0182039D,61,4.0,1.0,3.0,0x8002D8E9

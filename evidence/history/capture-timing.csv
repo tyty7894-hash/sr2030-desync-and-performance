@@ -1,0 +1,4 @@
+sim_time,sim_minute,matched_id,owner,captor,checkpoint_scale,assumed_local_spy_strength,divisor,threshold,whole_interval_trigger_words,estimated_from_checkpoint,candidate_from_checkpoint,candidate_from_seed,estimated_time_difference_minutes,candidate_word,prior_remainder,candidate_remainder,following_remainder,emulated_outcomes
+2031-11-01 03:24,963564,0x8002D141,163,199,0.9129766225814819,0,912977,0,4,326498,329639,35595714,1.962,0xB0345486,821090,0,485955,continue / retire path / continue
+2031-11-01 10:10,963970,0x80029E5D,177,136,0.9071985483169556,9.0,907199,56,145,976294,974288,36240363,-1.254,0xB2DFD81A,19949,6,159917,continue / retire path / continue
+2031-11-01 10:13,963973,0x80026197,321,199,0.7585545182228088,0,758555,0,2,981096,981250,36247325,0.096,0xE9EF23B2,103066,0,59386,continue / retire path / continue
